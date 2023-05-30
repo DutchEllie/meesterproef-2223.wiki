@@ -1,2 +1,2 @@
-## Nav
-* [Debriefing](https://github.com/DragonSake/browser-technologies-2223/wiki/Week-1-What-did-I-do%3F)
+## Navbar
+* [Debriefing](https://github.com/DutchEllie/meesterproef-2223/wiki/Debriefing)
