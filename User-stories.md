@@ -7,7 +7,7 @@
 
 ***
 
-Challenge houder:
+### Challenge houder
 1. Als challengehouder (docent/bedrijf/organisatie) in overleg met TIOC een challengepagina kunnen aanmaken. Deze wil ik aantrekkelijk kunnen maken door video's, gifs, beeldmateriaal en tekst op te kunnen maken en toe te kunnen voegen. Daarnaast wil ik bestanden kunnen aanbieden die nodig zijn voor de challenge.
 2. Als challengehouder wil ik een challenge kunnen promoten, zodat er zoveel mogelijk deelnemers zich aanmelden. 
 3. Als challengehouder wil ik kunnen zien wie zich uiteindelijk hebben ingeschreven op de challenge als deelnemer.
