@@ -14,3 +14,14 @@
 * Challengehouders kunnen de bijdragen van deelnemers beoordelen om de uitslag te bepalen.
 * Challengehouders kunnen de uitslag samen met TIOC publiceren.
 * Challengehouders kunnen de bijdragen van deelnemers openbaar zetten op de TIOC website.
+
+***
+
+# Pagina's
+
+* Challenge overzicht pagina waar je de challenges ziet en kan opslaan met een bookmark. (Misschien nog een share button)
+* Challenge informatie pagina waar je bestanden kan downloaden die nodig zijn voor de challenge en waar je jezelf kan inschrijven en je werk kan inleveren.
+* Nieuwe challenge aanmaken.
+* Deelnemer pagina met alle challenges.
+* Deelnemer pagina met feedback van de challenge.
+* Admin pagina waar je feedback en rating geeft en iemand laat winnen.
