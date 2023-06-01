@@ -1,47 +1,29 @@
-# Agile Debriefing
+Beste Bart-Jan Steerenberg,
 
-## Context
-Het project draait om de creatie van een platform voor de Institute of Creativity (TIOC), dat bestaat uit de Hogeschool van Amsterdam en andere hogescholen. Het doel is om een plek te bieden waar studenten hun creatieve proces en opdrachten kunnen delen. Dit platform zal elementen van competitie en beoordeling bevatten, met als uiteindelijke doel het stimuleren van creativiteit en het delen van ideeën.
+Hierbij ontvang je de debriefing voor de opdracht van The Institute Of Creativity (TIOC) betreffende het ontwerp en de ontwikkeling van een 'crowd storming functionaliteit' voor het platform tioc.nl. Met deze functionaliteit kunnen deelnemers meedoen aan design challenges en kunnen docenten, bedrijven en organisaties challenges uitzetten voor (project)onderwijs, studenten en professionals. 
 
-***
+Hieronder vind je de belangrijkste informatie en specificaties met betrekking tot de opdracht:
 
-## Technologieën
-Het platform zal worden gebouwd met Strapi in de backend en TypeScript met het Next.js framework in de frontend.
+1. Contactgegevens:
+- Organisatie: The Institute Of Creativity (TIOC)
+- Contactpersoon: Bart-Jan Steerenberg (Founder & directeur)
+- Contactgegevens: 
+   - E-mail: bartjan@tioc.nl
+   - Telefoonnummer: +31 123456789
+- Datum aanvraag: 30 mei 2023
+- Datum oplevering: 29 juni 2023
 
-***
+2. Achtergrondinformatie:
+TIOC is een organisatie gespecialiseerd in creatief onderwijs en de ontwikkeling van designvaardigheden. Het platform tioc.nl biedt een community waar studenten, professionals en docenten elkaar kunnen ontmoeten, kennis kunnen delen en deelnemen aan design challenges. TIOC heeft als unique selling points expertise in designonderwijs, interdisciplinair leren, praktijkgerichte benadering en een actieve community van deelnemers.
 
-## User Stories
-### Gebruikers:
-Als gebruiker wil ik geschikte challenges kunnen vinden en kunnen selecteren/bewaren.
-Als gebruiker wil ik kunnen inschrijven op een challenge en de mogelijkheid hebben om met andere TIOC leden samen aan een challenge deel te nemen.
-Als gebruiker wil ik mijn werk, dat ik heb gemaakt voor de betreffende challenge, kunnen uploaden en laten beoordelen door de jury.
-Als gebruiker wil ik kunnen zien wat de rating en de feedback is die ik heb ontvangen van de challenge owner (docent/bedrijf/organisatie) en uiteindelijk het resultaat van de challenge. (uitslag)
-Na afloop van de challenge wil ik het resultaat van andere deelnemers willen zien.
-***
+3. Opdrachtomschrijving:
+De opdracht is om een 'crowd storming functionaliteit' te ontwerpen en ontwikkelen voor tioc.nl. Deze functionaliteit stelt deelnemers in staat om deel te nemen aan design challenges, terwijl docenten, bedrijven en organisaties challenges kunnen uitzetten voor (project)onderwijs, studenten en professionals. Het doel is om een gestroomlijnde en interactieve ervaring te creëren, waarbij deelnemers eenvoudig geschikte challenges kunnen vinden, zich kunnen inschrijven, kunnen samenwerken en hun werk kunnen uploaden voor beoordeling.
 
-## Administratoren:
-Als admin (docent/bedrijf/organisatie) in overleg met TIOC een challengepagina kunnen aanmaken. Deze wil ik aantrekkelijk kunnen maken door video's, gifs, beeldmateriaal en tekst op te kunnen maken en toe te kunnen voegen. Daarnaast wil ik bestanden kunnen aanbieden die nodig zijn voor de challenge.
-Als admin wil ik een challenge kunnen promoten, zodat er zoveel mogelijk deelnemers zich aanmelden.
-Als admin wil ik kunnen zien wie zich uiteindelijk hebben ingeschreven op de challenge als deelnemer.
-Als admin wil ik de bijdragen van de deelnemers kunnen beoordelen om uiteindelijk een uitslag te kunnen bepalen.
-Samen met TIOC wil ik de einduitslag kunnen publiceren en tegelijk de challenge daarmee promoten. Daarna zullen alle bijdragen van de deelnemers openbaar worden gezet op de TIOC website.
+4. Aanleiding:
+Deze opdracht komt voort uit de groeiende vraag naar design challenges en projectonderwijs binnen TIOC. Het huidige platform heeft beperkte functionaliteit voor het organiseren en beheren van challenges. Door het implementeren van de 'crowd storming functionaliteit' streven we ernaar de ervaring van deelnemers en challenge-owners te verbeteren, en een bredere community van creatieve professionals aan te trekken.
 
-***
+5. Doelstelling:
+Het doel is om een gebruiksvriendelijke en intuïtieve 'crowd storming functionaliteit' te creëren die voldoet aan de behoeften van deelnemers, docenten en bedrijven/organisaties. We streven naar een naadloze gebruikerservaring, waarbij deelnemers eenvoudig challenges kunnen vinden, zich kunnen inschrijven, kunnen samenwerken en hun werk kunnen uploaden. De functionaliteit moet ook voorzien in beoordelingen, feedback en resultaten van challenges.
 
-## Plan
-Om ervoor te zorgen dat we met een Agile benadering aan dit project werken, zullen we de volgende stappen ondernemen:
-
-* Sprint Planning: Bepaal welke user stories we in de eerste sprint willen opnemen en schat de inspanning die nodig is om deze te voltooien.
-
-* Daily Scrum Meetings: Voer dagelijkse Scrum-bijeenkomsten uit om de voortgang te bespreken en eventuele blokkades of problemen te identificeren.
-
-* Sprint Review: Aan het einde van elke sprint zullen we het voltooide werk demonstreren aan de stakeholders en feedback verzamelen.
-
-* Sprint Retrospective: Reflecteer op wat goed ging en wat verbeterd kan worden in de volgende sprint.
-
-* Testing & Implementation: Een groot deel van de functionaliteit moet getest worden, of we moeten deze zelf implementeren.
-
-***
-
-## Doel
-Het uiteindelijke doel is om een soort "Behance Plus" te maken, een platform dat dient als portfolio voor studenten en een plek om creatieve uitdagingen aan te gaan, te delen en te beoordelen. We zullen ons richten op het creëren van een gebruiksvriendelijke, boeiende en motiverende omgeving voor alle gebruikers.
+6. Oplevering:
+Het concrete resultaat van deze opdracht is het ontwerp en de ontwikkeling van de 'crowd storming functional
