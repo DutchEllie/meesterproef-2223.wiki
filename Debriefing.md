@@ -25,5 +25,5 @@ Deze opdracht komt voort uit de groeiende vraag naar design challenges en projec
 <!--- 5. Doelstelling: --->
 Het doel is om een gebruiksvriendelijke en intuïtieve 'crowd storming functionaliteit' te creëren die voldoet aan de behoeften van deelnemers, docenten en bedrijven/organisaties. We streven naar een naadloze gebruikerservaring, waarbij deelnemers eenvoudig challenges kunnen vinden, zich kunnen inschrijven, kunnen samenwerken en hun werk kunnen uploaden. De functionaliteit moet ook voorzien in beoordelingen, feedback en resultaten van challenges.
 
-<!--- 6. Oplevering:
+<!--- 6. Oplevering: --->
 Het concrete resultaat van deze opdracht is het ontwerp en de ontwikkeling van de 'crowd storming functional
