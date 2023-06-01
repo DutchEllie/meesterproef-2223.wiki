@@ -4,7 +4,7 @@ Hierbij ontvang je de debriefing voor de opdracht van The Institute Of Creativit
 
 Hieronder vind je de belangrijkste informatie en specificaties met betrekking tot de opdracht:
 
-1. Contactgegevens:
+Contactgegevens:
 - Organisatie: The Institute Of Creativity (TIOC)
 - Contactpersoon: Bart-Jan Steerenberg (Founder & directeur)
 - Contactgegevens: 
@@ -13,7 +13,7 @@ Hieronder vind je de belangrijkste informatie en specificaties met betrekking to
 - Datum aanvraag: 30 mei 2023
 - Datum oplevering: 29 juni 2023
 
-2. Achtergrondinformatie:
+// 2. Achtergrondinformatie:
 TIOC is een organisatie gespecialiseerd in creatief onderwijs en de ontwikkeling van designvaardigheden. Het platform tioc.nl biedt een community waar studenten, professionals en docenten elkaar kunnen ontmoeten, kennis kunnen delen en deelnemen aan design challenges. TIOC heeft als unique selling points expertise in designonderwijs, interdisciplinair leren, praktijkgerichte benadering en een actieve community van deelnemers.
 
 3. Opdrachtomschrijving:
