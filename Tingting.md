@@ -7,6 +7,7 @@ Kick off meesterproef
 
 ## Woensdag 31 mei 2023
 Op bezoek bij de opdrachtgever
+Agenda gemaakt
 
 ***
 
