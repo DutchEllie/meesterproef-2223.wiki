@@ -29,7 +29,9 @@
 ***
 
 ## Could have
-
+- [ ] Lijst/blokweergave
+- [ ] Contact de deelnemer (misschien via hun profiel door middel van een contactformulier)
+- [ ] Challengehouders geven sterren door middel van cijfers
 
 ***
 
