@@ -8,4 +8,4 @@ Keywords:
 
 ## Week 3
 
-- Maandag: Vergaderd
+- Maandag: Vergaderd. De planning van de dag is vooral door de mensen aangepast en geadapteerd. Dus het was nuttig om mensen aan het werk te krijgen.
