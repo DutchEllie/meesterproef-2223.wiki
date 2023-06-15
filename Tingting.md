@@ -82,7 +82,8 @@ De edit challenge pagina gemaakt samen met Sundous.
 ***
 
 ## Woensdag 07 juni 2023
-
+Dashboard
+Medailles
 
 ***
 
@@ -91,7 +92,8 @@ De edit challenge pagina gemaakt samen met Sundous.
 ***
 
 ## Vrijdag 09 juni 2023
-
+10:00 treehouse
+Planning voor maandag
 ***
 
 ## Maandag 12 juni 2023
