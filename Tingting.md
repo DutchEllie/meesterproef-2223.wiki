@@ -17,7 +17,7 @@ Tijd: 12:00.
 
 Product Owners: Bart-Jan Steerenberg, Nauko Leong en Anneloes van Gaalen
 * Bart-Jan Steerenberg: founder & director
-*Anneloes van Gaalen: content director & branding
+* Anneloes van Gaalen: content director & branding
 * Nauko Leong: product & strategy
 
 Presentatie: https://docs.google.com/presentation/d/1ndBcrWcRLQTAELbnXX1Z3ZvhLRQuRBQahkcLZzYEOLY/edit#slide=id.p
