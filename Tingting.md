@@ -1,6 +1,8 @@
 # Productbiografie
 
-## Dinsdag 30 mei 2023
+## Week 1 Dinsdag 30 mei 2023 - 2 juni 2023 
+
+### Dinsdag 30 mei 2023
 Kick off meesterproef. Bij de meesterproef laat je zien wat je hebt geleerd tijdens de minor Web Design & Development. Minimaal 4 vakken moeten erin verwerkt worden.
 
 ### Opleveringen
@@ -10,7 +12,7 @@ Kick off meesterproef. Bij de meesterproef laat je zien wat je hebt geleerd tijd
 
 ***
 
-## Woensdag 31 mei 2023
+### Woensdag 31 mei 2023
 Op bezoek bij de opdrachtgever en briefing gehad.
 Locatie: T.T Neveritaweg 55.
 Tijd: 12:00.
@@ -55,7 +57,7 @@ Agenda gemaakt
 
 ***
 
-## Donderdag 01 juni 2023
+### Donderdag 01 juni 2023
 Debriefing
 MoSCoW
 Requirements
@@ -63,55 +65,59 @@ User stories
 
 ***
 
-## Vrijdag 02 juni 2023
+### Vrijdag 02 juni 2023
 Debriefing afgerond
 Opdrachtgever bezoekt ons op het TTH.
 Begin gemaakt met persona's
 
 ***
 
-## Maandag 05 juni 2023
+## Week 2 Maandag 5 juni 2023 - 9 juni 2023
+
+### Maandag 05 juni 2023
 Online
 Persona's afgemaakt
 
 ***
 
-## Dinsdag 06 juni 2023
+### Dinsdag 06 juni 2023
 De edit challenge pagina gemaakt samen met Sundous.
 
 ***
 
-## Woensdag 07 juni 2023
+### Woensdag 07 juni 2023
 Dashboard
 Medailles
 
 ***
 
-## Donderdag 08 juni 2023
+### Donderdag 08 juni 2023
 
 ***
 
-## Vrijdag 09 juni 2023
+### Vrijdag 09 juni 2023
 10:00 treehouse
 Planning voor maandag
 ***
 
-## Maandag 12 juni 2023
+## Week 3 Maandag 12 juni - 16 juni 2023
+
+### Maandag 12 juni 2023
 
 ***
 
-## Dinsdag 13 juni 2023
+### Dinsdag 13 juni 2023
 
 ***
 
-## Woensdag 14 juni 2023
+### Woensdag 14 juni 2023
 
 ***
 
-## Donderdag 15 juni 2023
+### Donderdag 15 juni 2023
 
 ***
 
-## Vrijdag 16 juni 2023
+### Vrijdag 16 juni 2023
 Treehouse 14:00
 ***
