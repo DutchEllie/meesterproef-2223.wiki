@@ -49,12 +49,53 @@ We moeten een beetje vergeten wat we nu hebben gedaan om het weer aan de praat t
 
 <details>
 <summary><h1>Week 3</h1></summary>
+Deze week zijn we begonnen met het identificeren van de behoeften van de gebruiker op elke pagina en het omzetten van deze behoeften in schetsen.
+— SCHETS IMAGES
 
+Daarna begon ik een aantal van deze schetsen om te zetten in hifi-ontwerp
+<details>
+<summary>Challenger dashboard</summary>
+
+![image](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/794ec53f-4c27-41e5-95c6-66fa3b718fb6)
+![image](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/76352cf6-4aea-4f76-bd0e-e55abe0c4596)
+
+</details>
+
+<details>
+<summary>Challenger entries Ja/Nee view</summary>
+
+![image](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/eed12bb1-7f4f-4adc-b47b-c3a0888d0e5e)
+![image](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/e2782de6-00df-435b-af1c-0320945729ff)
+
+</details>
+
+<details>
+<summary>Challenger entries uitgebreide view</summary>
+
+![image](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/53eb2b5c-c7ef-457b-99d9-3263f729bf29)
+![image](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/1ed0d38a-5315-4b4e-8d34-1160598d6cdd)
+
+![image](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/54d36193-03ef-41eb-bffb-d8b4897d99c1)
+![image](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/b2056c7e-bc96-4650-a19b-36194914a239)
+
+</details>
+
+Nadat de pagina's waren voorbereid, begon ik ze te koppelen om er een [🔗hifi-prototype](https://www.figma.com/proto/8BMfHxpqQN2b7JwFvRdjVP/Project?type=design&node-id=930-5250&scaling=min-zoom&page-id=900%3A4868&starting-point-node-id=930%3A5250&show-proto-sidebar=1) van te maken
+![image](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/93aa2854-d198-4459-b3d0-12f8487748b2)
+
+## Conclusie
+Het beoordelingsgesprek met de klant was positief en hij was tevreden met ons werk tot nu toe in vergelijking met de week ervoor. We hebben zeer nuttige feedback en tips gekregen en volgende week gaan we aan de slag met verbeteringen en het omzetten van ons werk in code.
 
 </details>
 
 <details>
 <summary><h1>Week 4</h1></summary>
+
+
+</details>
+
+<details>
+<summary><h1>Week 5</h1></summary>
 
 
 </details>
