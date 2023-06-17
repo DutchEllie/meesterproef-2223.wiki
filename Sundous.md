@@ -1,3 +1,5 @@
+# [notion versie](https://www.notion.so/Crowd-Storming-PB-294df19cf6324264992c356532aa3674?pvs=4)
+
 # Leer doelen
 1. Svelte-framework leren
 2. Over TypeScript leren
@@ -30,7 +32,7 @@ Door ons te verdiepen in het Svelte-framework en TypeScript, streven we ernaar o
 Deze week bestond ons werk voornamelijk uit het klonen van de bestaande pagina's die nodig waren voor de site. Hierdoor had ik het gevoel dat we geen significant vooruitgang boekten en misten we onderlinge organisatie.
 </details>
 
-<details open>
+<details>
 <summary><h1>Week 2</h1></summary>
 Sinds ik de basis ben gaan leren over Svelte en hoe ik in principe met hem om kan gaan, heb ik de persoonlijke pagina heb ik de footer als een test gemaakt.
 
