@@ -4,6 +4,7 @@
 1. Svelte-framework leren
 2. Over TypeScript leren
 3. UI states ontwerpen/coderen
+4. Nieuwe dingen leren over figma
 
 <details>
 <summary><h1>Week 1</h1></summary>
