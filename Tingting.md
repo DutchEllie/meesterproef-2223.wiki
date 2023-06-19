@@ -52,16 +52,86 @@ Challenge houder:
 4. Als challengehouder wil ik de bijdragen van de deelnemers kunnen beoordelen om uiteindelijk een uitslag te kunnen bepalen.
 5. Samen met TIOC wil ik de einduitslag kunnen publiceren en tegelijk de challenge daarmee promoten. Daarna zullen alle bijdragen van de deelnemers openbaar worden gezet op de TIOC website.
 
-
-Agenda gemaakt
+| Planning | Maandag | Dinsdag | Woensdag | Donderdag| Vrijdag |
+| -------- | ------- | ------- | -------- | -------- | ------- |
+| Week 1 | Pinksteren | 9:30 Kick off & 12:00 Treehouse | Zelfstandig werken | Zelfstandig werken | 12:00 TTH opdrachtgever komt op bezoek
+| Week 2 | Zelfstandig werken | 10:00 coach | Code review | Zelfstandig werken | 10:00 Treehouse bezoek opdrachtgever
+| Week 3 | 10:00 coach & 16:00 opdrachtgever komen op bezoek | Zelfstandig werken | Zelfstandig werken | Robert & Design review | 14:00 Treehouse opdrachtgever
+| Week 4 | Coach | Zelfstandig werken | Zelfstandig werken | Zelfstandig werken | Iteratie 4
+| Week 5 | Coach | Zelfstandig werken | Zelfstandig werken | Eindpresentatie | EXPO
 
 ***
 
 ### Donderdag 01 juni 2023
-Debriefing
-MoSCoW
-Requirements
+Aan de debriefing begonnen
+
+```
+Beste Bart-Jan Steerenberg,
+
+Hierbij ontvang je de debriefing voor de opdracht van The Institute Of Creativity (TIOC) betreffende het ontwerp en de ontwikkeling van een 'crowd storming functionaliteit' voor het platform tioc.nl. Met deze functionaliteit kunnen deelnemers meedoen aan design challenges en kunnen docenten, bedrijven en organisaties challenges uitzetten voor (project)onderwijs, studenten en professionals.
+
+Hieronder vind je de belangrijkste informatie en specificaties met betrekking tot de opdracht:
+
+Contactgegevens:
+
+Organisatie: The Institute Of Creativity (TIOC)
+Contactpersoon: Bart-Jan Steerenberg (Founder & directeur)
+Contactgegevens:
+E-mail: [bartjan@tioc.nl](mailto:bartjan@tioc.nl)
+Telefoonnummer: +31 123456789
+Datum aanvraag: 30 mei 2023
+Datum oplevering: 29 juni 2023
+TIOC is een organisatie gespecialiseerd in creatief onderwijs en de ontwikkeling van designvaardigheden. Het platform tioc.nl biedt een community waar studenten, professionals en docenten elkaar kunnen ontmoeten, kennis kunnen delen en deelnemen aan design challenges. TIOC heeft als unique selling points expertise in designonderwijs, interdisciplinair leren, praktijkgerichte benadering en een actieve community van deelnemers.
+
+De opdracht is om een 'crowd storming functionaliteit' te ontwerpen en ontwikkelen voor tioc.nl. Deze functionaliteit stelt deelnemers in staat om deel te nemen aan design challenges, terwijl docenten, bedrijven en organisaties challenges kunnen uitzetten voor (project)onderwijs, studenten en professionals. Het doel is om een gestroomlijnde en interactieve ervaring te creëren, waarbij deelnemers eenvoudig geschikte challenges kunnen vinden, zich kunnen inschrijven, kunnen samenwerken en hun werk kunnen uploaden voor beoordeling.
+
+Deze opdracht komt voort uit de groeiende vraag naar design challenges en projectonderwijs binnen TIOC. Het huidige platform heeft beperkte functionaliteit voor het organiseren en beheren van challenges. Door het implementeren van de 'crowd storming functionaliteit' streven we ernaar de ervaring van deelnemers en challenge-owners te verbeteren, en een bredere community van creatieve professionals aan te trekken.
+
+Het doel is om een gebruiksvriendelijke en intuïtieve 'crowd storming functionaliteit' te creëren die voldoet aan de behoeften van deelnemers, docenten en bedrijven/organisaties. We streven naar een naadloze gebruikerservaring, waarbij deelnemers eenvoudig challenges kunnen vinden, zich kunnen inschrijven, kunnen samenwerken en hun werk kunnen uploaden. De functionaliteit moet ook voorzien in beoordelingen, feedback en resultaten van challenges.
+
+Het concrete resultaat van deze opdracht is het ontwerp en de ontwikkeling van de 'crowd storming functional.
+
+```
+
+MoSCoW en requirements
+Must have
+
+- [ ] Challengehouders kunnen in overleg met TIOC een challengepagina aanmaken.
+- [ ] De aangemaakte challengepagina moet aantrekkelijk gemaakt kunnen worden door video's, gifs, beeldmateriaal en tekst toe te voegen.
+- [ ] De aangemaakte challengepagina moet bestanden kunnen bevatten die nodig zijn voor de challenge.
+- [ ] Challengehouders kunnen een challenge promoten.
+- [ ] Challengehouders kunnen zien wie zich heeft ingeschreven voor hun challenge.
+- [ ] Challengehouders kunnen de bijdragen van deelnemers beoordelen om de uitslag te bepalen.
+- [ ] Challengehouders kunnen de uitslag samen met TIOC publiceren.
+- [ ] Challengehouders kunnen de bijdragen van deelnemers openbaar zetten op de TIOC website.
+
+Should have
+
+- [ ] Deelnemers en challengehouders kunnen met behulp van een share-functionaliteit hun bijdragen of challenges delen op verschillende social media platforms.
+- [ ] (Realtime) aftellen tot de opening van een challenge en bestanden beschikbaar stellen.
+- [ ] Page-transition API (is voor Browser Tech, progressive enhancement, en voor CSSttR)
+
+Could have
+- [ ] Lijst/blokweergave
+- [ ] Contact de deelnemer (misschien via hun profiel door middel van een contactformulier)
+- [ ] Challengehouders geven sterren door middel van cijfers op het toetsenbord
+- [ ] Takenlijst
+
+Won't and Wouldn't have
+- [ ] Werkende security voor bijdragen van deelnemers
+
+Pagina's 
+
+* Nieuwe challenge aanmaken.
+* Admin pagina waar je feedback en rating geeft en iemand laat winnen.
+
 User stories
+
+* Als challengehouder (docent/bedrijf/organisatie) in overleg met TIOC een challengepagina kunnen aanmaken. Deze wil ik aantrekkelijk kunnen maken door video's, gifs, beeldmateriaal en tekst op te kunnen maken en toe te kunnen voegen. Daarnaast wil ik bestanden kunnen aanbieden die nodig zijn voor de challenge.
+* Als challengehouder wil ik een challenge kunnen promoten, zodat er zoveel mogelijk deelnemers zich aanmelden.
+* Als challengehouder wil ik kunnen zien wie zich uiteindelijk hebben ingeschreven op de challenge als deelnemer.
+* Als challengehouder wil ik de bijdragen van de deelnemers kunnen beoordelen om uiteindelijk een uitslag te kunnen bepalen.
+* Samen met TIOC wil ik de einduitslag kunnen publiceren en tegelijk de challenge daarmee promoten. Daarna zullen alle bijdragen van de deelnemers openbaar worden gezet op de TIOC website.
 
 ***
 
@@ -75,13 +145,21 @@ Begin gemaakt met persona's
 ## Week 2 Maandag 5 juni 2023 - 9 juni 2023
 
 ### Maandag 05 juni 2023
-Online
-Persona's afgemaakt
+Online gewerkt, omdat het team niet offline samen kon komen door het openbaar vervoer.
+Ik heb de persona's afgemaakt.
+
+<img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/dcdf12c3-174f-4fac-b9d5-452ba6a23eeb" width="500" />
+
+<img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/bd53f210-4e62-4efd-ad8b-69d01f442f07" width="500" />
 
 ***
 
 ### Dinsdag 06 juni 2023
-De edit challenge pagina gemaakt samen met Sundous.
+Samen met Sundous hebben we de profiel pagina, challenge aanmaak pagina gemaakt en de edit pagina.
+
+<img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/1cb2eb81-cc42-471c-8b5b-21720fe01b40" width="500" />
+
+<img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/8e30e8b7-1c6e-4dcc-a265-7e9c8d1919c8" width="500" />
 
 ***
 
@@ -120,4 +198,12 @@ Planning voor maandag
 
 ### Vrijdag 16 juni 2023
 Treehouse 14:00
+***
+
+### Maandag 19 juni 2023
+Feedback verwerken
+***
+
+### Dinsdag 20 juni 2023
+
 ***
