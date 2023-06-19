@@ -24,6 +24,8 @@ Product Owners: Bart-Jan Steerenberg, Nauko Leong en Anneloes van Gaalen
 
 Presentatie: https://docs.google.com/presentation/d/1ndBcrWcRLQTAELbnXX1Z3ZvhLRQuRBQahkcLZzYEOLY/edit#slide=id.p
 
+Figma: https://www.figma.com/file/teVrkF3Apm9vamjNJAylUo/Crowdfunding-Landing-Page---Exploration-(Community)?type=design&node-id=0%3A1&t=YcHDV7IceFlkKZLJ-1
+
 ### What is TIOC
 
 The Institute of Creativity researches creativity and teaches people to increase their creativity through skills training, sprints, creativity training, creativity consultancy, crowd storming, design challenges and educational advice.
@@ -165,7 +167,15 @@ Samen met Sundous hebben we de profiel pagina, challenge aanmaak pagina gemaakt 
 
 ### Woensdag 07 juni 2023
 Dashboard
+<img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/4d5c5807-9a3f-4cf0-89f8-7a539533243d" width="500" />
+
 Medailles
+![Asset 1](https://github.com/DutchEllie/meesterproef-2223/assets/40611000/84be9bb8-432a-4d1d-9952-d52f4c954c2b)
+
+![Asset 2](https://github.com/DutchEllie/meesterproef-2223/assets/40611000/ca193141-6ed9-4a1e-a4a8-acb5585de64d)
+
+![Asset 3](https://github.com/DutchEllie/meesterproef-2223/assets/40611000/bebeff3b-0481-4d01-8dbe-8a9583e5b4cf)
+
 
 ***
 
@@ -181,7 +191,7 @@ Planning voor maandag
 ## Week 3 Maandag 12 juni - 16 juni 2023
 
 ### Maandag 12 juni 2023
-
+Brainstormen
 ***
 
 ### Dinsdag 13 juni 2023
