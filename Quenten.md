@@ -72,4 +72,91 @@ Wat we echter zijn verloren in kwantitatief verricht werk, hebben we teruggewonn
 
 ## Week 3
 
-- Maandag: Vergaderd. De planning van de dag is vooral door de mensen aangepast en geadapteerd. Dus het was nuttig om mensen aan het werk te krijgen.
+Op maandag zijn we begonnen met een grote vergadering met iedereen van de twee aparte groepen.
+Hier hebben we met z'n allen besproken hoe we het vanaf nu gingen aanpakken.
+Deze vergadering heb ik geleid.
+Hieronder is de agenda te zien die we hebben gebruikt tijdens deze vergadering:
+
+```md
+# Agenda
+
+## Aanwezigen
+
+- Quenten
+- Safouane
+- Sundous
+- Tingting
+- Melvin
+- Bram
+- Jeffrey
+- Jesse
+
+## Vergaderpunten
+
+1. Reden van een vergadering
+2. Doel van vandaag
+    1. Bart-Jan komt vandaag om 4 uur langs
+3. Werkzaamheden
+    1. Requirements van gebruikers uitwerken in functionaliteiten
+    2. Bedenken welke pagina's daarvoor nodig zijn.
+        1. Daarna met dot-voting stemmen op eventuele feedback
+    3. Opschrijven op papier
+        1. Wat we verwachten te zien op de pagina
+        2. Wat we verwachten te kunnen doen op de pagina
+    4. Groepen van twee personen maken
+        1. Iedereen werkt in die groepen aan wireflows van de pagina's (wireflows, absoluut geen hi-fi designs)
+    5. Daarna gaan mensen aan de HTML zitten van die wireflows.
+        1. En **twee** mensen gaan dan aan de Hi-Fi designs werken.
+    6. Stand-up aan het einde van de dag en Bart-Jan komt langs.
+
+## W.V.T.T.K.
+
+## Rondvraag
+
+## Afsluiting
+```
+
+Zoals te zien in de agenda is er duidelijke structuur opgezet voor het werk dat we vanaf nu gingen verrichten.
+Als eerste was het nodig om nogmaals concreet de user stories uit te werken in functionaliteit en om alles uit te denken voordat we gingen werken aan wireflows.
+Het gebruik van wireflows was ook iets dat we vanaf het begin hadden moeten doen, maar niet hadden gedaan.
+
+Na de vergadering zijn de twee aparte groepen aan twee aparte tafels aan het werk gegaan, om elkaar zo min mogelijk te storen.
+Ik merkte in onze groep dat er vanaf het begin bij de eerste stap van het uitdenken al heel snel weerstand was tegen het plan om alle functionaliteit uit te denken voordat we pagina's hadden gemaakt.
+Uiteindelijk hebben we besloten om toch met de planning door te gaan en de functionaliteit uit te denken voordat we pagina's gingen designen.
+
+Het maken van groepen van twee is uiteindelijk niet gebeurt, maar dat was geen probleem.
+Uiteindelijk is er alsnog productief gewerkt, waarschijnlijk productiever dan wanneer we het plan hadden gevolgd.
+
+Aan het einde van de dag hadden we naast een aantal wireframes een goed idee van de functionaliteiten van de pagina's en welke pagina's we nodig zouden hebben.
+Dit hebben we opgeschreven op een stuk papier:
+
+![image](https://github.com/DutchEllie/meesterproef-2223/assets/6501187/a3220f72-aa1e-492f-b27c-cc708da40611)
+
+Om vier uur kwam de opdrachtgever weer langs om nogmaals te checken hoe het nu ging.
+Toen we aanzienlijk veel progressie konden aantonen die we die dag hadden gemaakt was hij daar erg tevreden mee.
+
+De rest van de week zijn we verder gegaan met het designen van de wireflows en daarna met het maken van de Hi-Fi designs.
+Dit deden wij in Figma.
+
+|![image](https://github.com/DutchEllie/meesterproef-2223/assets/6501187/16847c42-92fa-4fcf-b293-f6c9a62438c9)|![image](https://github.com/DutchEllie/meesterproef-2223/assets/6501187/0af6bd77-dc32-4452-8017-3b74d8e484a4)|
+|--|--|
+|Overview pagina|Detail dashboard pagina|
+
+Op vrijdag hadden we nogmaals een gesprek met de opdrachtgever waar we uitgebreider in konden gaan op de details en meer vragen konden stellen.
+De opdrachtgever was erg tevreden deze week en heeft de designs grotendeels goedgekeurd, op een paar kleine details na.
+Deze designs zouden we de volgende week gaan verwerken.
+
+### Conclusie
+
+Over het algemeen is deze week een groot succes geweest.
+Nadat we een beetje een wake-up call kregen van de opdrachtgever zijn we er volledig in geslaagd om onszelf aan het werk te zetten om het product snel te gaan maken.
+
+## Week 4
+
+Maandag: Taken verdelen, feedback verwerken van gesprek, aan code om wat dingen te maken. Designs voor procenten weghalen, rode en groene kleuren toevoegen bij de increases en decreases in hoeveelheid deelnemers.
+Dinsdag: thuiswerken. Timeline component gemaakt. 
+![image](https://github.com/DutchEllie/meesterproef-2223/assets/6501187/64b377f8-92c7-48a4-bd6b-66ccb6a81917)
+
+
+
+ 
