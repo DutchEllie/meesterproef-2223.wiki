@@ -170,9 +170,9 @@ Dashboard
 <img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/4d5c5807-9a3f-4cf0-89f8-7a539533243d" width="500" />
 
 Medailles
-<img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/84be9bb8-432a-4d1d-9952-d52f4c954c2b" width="300" />
-<img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/ca193141-6ed9-4a1e-a4a8-acb5585de64d" width="300" />
-<img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/bebeff3b-0481-4d01-8dbe-8a9583e5b4cf" width="300" />
+<img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/84be9bb8-432a-4d1d-9952-d52f4c954c2b" width="200" />
+<img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/ca193141-6ed9-4a1e-a4a8-acb5585de64d" width="200" />
+<img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/bebeff3b-0481-4d01-8dbe-8a9583e5b4cf" width="200" />
 
 ***
 
