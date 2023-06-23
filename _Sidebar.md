@@ -11,3 +11,7 @@
 * [Melvin](https://github.com/DutchEllie/meesterproef-2223/wiki/Melvin)
 * [Tingting](https://github.com/DutchEllie/meesterproef-2223/wiki/Tingting)
 * [Sundous](https://github.com/DutchEllie/meesterproef-2223/wiki/Sundous)
+* [Jeffrey](https://github.com/DutchEllie/meesterproef-2223/wiki/Jeffrey)
+* [Safouane](https://github.com/DutchEllie/meesterproef-2223/wiki/Safouane)
+* [Jesse](https://github.com/DutchEllie/meesterproef-2223/wiki/Jesse)
+* [Bram](https://github.com/DutchEllie/meesterproef-2223/wiki/Bram)
