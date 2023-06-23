@@ -153,9 +153,20 @@ Nadat we een beetje een wake-up call kregen van de opdrachtgever zijn we er voll
 
 ## Week 4
 
+Op maandag in week vier hebben we aan het begin in onze groep een beetje de taken verdeelt.
+Tijdens de feedback van week drie hebben we bijvoorbeeld te horen gekregen dat we geen procenten moesten gebruiken op de overzichtspagina.
+We hadden namelijk procenten gebruikt om te laten zien wat voor week-over-week verschil er is geweest voor de deelnemers- en inzendingaantallen.
+Dit moest worden aangepast en er moest ook met rood en groen worden aangegeven wat voor verschil er is geweest.
+
+![image](https://github.com/DutchEllie/meesterproef-2223/assets/6501187/9e70aba2-a943-4753-9233-2668b8ceaf77)
+
+Maandag was dus veel designen, maar dinsdag heb ik meer aan code gewerkt.
+Dit heb ik thuis gedaan, omdat de rest van de groep ook thuis bleef en dat voor mij ook beter uitkwam.
+
 Maandag: Taken verdelen, feedback verwerken van gesprek, aan code om wat dingen te maken. Designs voor procenten weghalen, rode en groene kleuren toevoegen bij de increases en decreases in hoeveelheid deelnemers.
 Dinsdag: thuiswerken. Timeline component gemaakt. 
 ![image](https://github.com/DutchEllie/meesterproef-2223/assets/6501187/64b377f8-92c7-48a4-bd6b-66ccb6a81917)
+
 
 
 
