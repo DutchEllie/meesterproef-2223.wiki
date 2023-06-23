@@ -162,12 +162,25 @@ Dit moest worden aangepast en er moest ook met rood en groen worden aangegeven w
 
 Maandag was dus veel designen, maar dinsdag heb ik meer aan code gewerkt.
 Dit heb ik thuis gedaan, omdat de rest van de groep ook thuis bleef en dat voor mij ook beter uitkwam.
+Ik heb de tijdline component gemaakt, waar ik best trots op ben uiteindelijk.
 
-Maandag: Taken verdelen, feedback verwerken van gesprek, aan code om wat dingen te maken. Designs voor procenten weghalen, rode en groene kleuren toevoegen bij de increases en decreases in hoeveelheid deelnemers.
-Dinsdag: thuiswerken. Timeline component gemaakt. 
 ![image](https://github.com/DutchEllie/meesterproef-2223/assets/6501187/64b377f8-92c7-48a4-bd6b-66ccb6a81917)
 
+De rest van de week heb ik hier en daar nog wat geprogrammeerd.
+Ik heb bijvoorbeeld de deelnemerstabel op de challenge-detail pagina gemaakt.
+Deze heeft sorteerfunctie en kan dynamisch worden gevult met data.
 
+![image](https://github.com/DutchEllie/meesterproef-2223/assets/6501187/a594a802-9dee-4cde-a19a-c3ed2af04584)
 
+Op vrijdag hadden wij weer een gesprek met de opdrachtgever, waar we weer feedback kregen op ons werk.
+Zij vonden het deze keer wel weer goed en er hoefde niet veel aangepast te worden.
+De groep die de deelnemerspagina's maakte kreeg echter te horen dat ze nog veel werk moesten doen aan hun pagina's.
+De gehele flow van de applicatie was nog niet goed.
 
- 
+Echter, aan het einde van het gesprek werd voor de opdrachtgever pas duidelijk dat het project de volgende week zou eindigen, wat de situatie een beetje veranderde.
+De opdrachtgever was onder indruk dat het project nog twee of drie weken zou duren, maar het was in werkelijkheid al bijna klaar.
+Na het gesprek hebben we een goede debriefing gehad en een gesprekje met Vasilis om te bespreken wat onze volgende stap moest worden.
+De opdracht zoals door school gegeven is een development opdracht en zo wordt het ook beoordeeld, maar de opdrachtgever wilt meer een design hebben en een werkend prototype.
+
+We hebben tijdens het gesprek met Vasilis veel meer inzicht gekregen in wat we moesten doen.
+Hieruit kwam als belangrijkste punt dat er geen design aangeleverd moet worden, maar dat we een design in de browser moeten maken, in plaats van in Figma.
