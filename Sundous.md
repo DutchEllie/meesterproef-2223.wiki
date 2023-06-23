@@ -89,9 +89,396 @@ Het beoordelingsgesprek met de klant was positief en hij was tevreden met ons we
 
 </details>
 
-<details>
+<details open>
 <summary><h1>Week 4</h1></summary>
+Ik ben verheugd dat we officieel gestart zijn met het coderen. Ons hoofddoel is nu om onze ontwerpen om te zetten naar functionele codepagina's. Eerst hebben we een vergadering gehad om de rollen te bespreken en te bepalen wie verantwoordelijk zal zijn voor welk gedeelte van het project.
 
+Voor het coderen van de "Challenge upload" pagina heb ik de volgende componenten gemaakt om mijn hoofdpagina op te bouwen:
+- List van input
+- select menu
+- input (text , url  , date)
+- textarea
+- Drag en Dropp
+
+![image](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/7a22000d-34a6-49a5-a1fe-6b516ad23083)
+
+
+Voor de beoordelingspagina heb ik de volgende componenten gemaakt:
+- Beoordeling formulier
+ 
+![image](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/995de711-2b00-406a-a01a-e36e06edb652) 
+![image](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/883328e5-97d8-4500-aa89-fe241fa2bb21)
+
+<details>
+<summary>De slider code</summary>
+```JS
+<script lang="ts">
+	export let titel: string;
+	export let icon: string = 'hearteyes';
+	export let level: string = 'So bad';
+	let iconURL: string;
+
+	switch (icon) {
+		case 'hearteyes': {
+			iconURL = 'url(/love-eyes-smiley.svg)';
+			break;
+		}
+		case 'fire': {
+			iconURL = 'url(/fire-emoji.svg)';
+			break;
+		}
+		case 'rocket': {
+			iconURL = 'url(/rocket-emoji.svg)';
+			break;
+		}
+	}
+
+	let sliderValue: number;
+	sliderValue = 0;
+	let color: string;
+	let weight: string;
+	let score: number = 0;
+
+	import { createEventDispatcher } from 'svelte';
+	const dispatch = createEventDispatcher();
+
+	interface Ranking {
+		rank: string;
+	}
+
+	let rankings: Ranking[] = [
+		{ rank: 'so bad' },
+		{ rank: 'bad' },
+		{ rank: 'good' },
+		{ rank: 'super' },
+		{ rank: 'amazing' },
+		{ rank: 'So amazing' }
+	];
+
+	$: {
+		console.log('sliderValue:', sliderValue);
+	}
+
+	function handleSliderInput(event: Event) {
+		sliderValue = Number((event.target as HTMLInputElement).value);
+		dispatch('sliderInput', sliderValue); // Dispatch the event with the current sliderValue
+
+		if (sliderValue == 0 && sliderValue < rankings.length) {
+			level = rankings[sliderValue].rank;
+			color = 'black';
+			weight = 'lighter';
+		} else if (sliderValue == 1 && sliderValue < rankings.length) {
+			level = rankings[sliderValue].rank;
+			color = 'black';
+			weight = 'lighter';
+		} else if (sliderValue == 2 && sliderValue < rankings.length) {
+			level = rankings[sliderValue].rank;
+			color = 'black';
+			weight = 'lighter';
+		} else if (sliderValue == 3 && sliderValue < rankings.length) {
+			level = rankings[sliderValue].rank;
+			color = 'black';
+			weight = 'lighter';
+		} else if (sliderValue == 4 && sliderValue < rankings.length) {
+			level = rankings[sliderValue].rank;
+			color = 'red';
+			weight = 'bolder';
+		} else {
+			level = rankings[sliderValue].rank;
+			color = 'red';
+			weight = 'bolder';
+		}
+	}
+</script>
+```
+```html
+<label>
+	<h3>{titel}:</h3>
+	<p style:color style:font-weight={weight}>{level}</p>
+	<input
+		type="range"
+		min="0"
+		max="5"
+		step="1"
+		class={icon}
+		on:input={handleSliderInput}
+		bind:value={sliderValue}
+		required
+	/>
+</label>
+```
+
+```css
+<style>
+
+	label {
+		width: 100%;
+		height: fit-content;
+
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		column-gap: 0.5em;
+		margin-top: 1em;
+	}
+
+	label h3 {
+		font-weight: lighter;
+		text-transform: capitalize;
+		justify-self: start;
+	}
+
+	label p {
+		text-transform: capitalize;
+		justify-self: end;
+
+		padding: .25em .5em;
+		border-radius: .5em;
+
+		background-color: white;
+	}
+
+	label input[type='range'] {
+		appearance: none;
+		-webkit-appearance: none;
+		margin: 18px 0;
+		width: 100%;
+
+		grid-column: 1/-1;
+		border-radius: 5em;
+
+		background: rgba(145, 145, 145, 0.198);
+		background-image: linear-gradient(
+			to right,
+			rgba(145, 145, 145, 0.198) 0 23%,
+			black 0 23.5%,
+			rgba(145, 145, 145, 0.198) 0 41%,
+			black 0 41.5%,
+			rgba(145, 145, 145, 0.198) 0 60%,
+			black 0 60.5%,
+			rgba(145, 145, 145, 0.198) 0 77%,
+			black 0 77.5%,
+			rgba(255, 255, 255, 0.198) 0 99%,
+			black 0 99.5%
+		);
+
+		overscroll-behavior-x: contain;
+	}
+	label input[type='range']:focus {
+		outline: none;
+	}
+	label input[type='range']::-webkit-slider-runnable-track {
+		width: 100%;
+		height: 1em;
+		cursor: pointer;
+		background-color: transparent;
+		border-radius: 5em;
+	}
+
+	label input[type='range']::-webkit-slider-thumb {
+		-webkit-appearance: none;
+		--size: 3em;
+		height: var(--size);
+		width: var(--size);
+		border-radius: 50%;
+		background: transparent;
+		background-position: center;
+		background-repeat: no-repeat;
+		background-size: cover;
+		cursor: pointer;
+		margin-top: -14px;
+	}
+
+	label input[type='range']::-moz-range-track {
+		width: 100%;
+		height: 1em;
+		cursor: pointer;
+
+		border-radius: 5em;
+	}
+
+	label input[type='range']::-moz-range-thumb {
+		--size: 2.5em;
+		height: var(--size);
+		width: var(--size);
+		border-radius: 50%;
+		background: transparent;
+		background-position: center;
+		background-repeat: no-repeat;
+		background-size: cover;
+		cursor: pointer;
+		border: none;
+	}
+
+	label input[type='range'].hearteyes::-webkit-slider-thumb {
+		background-image: url(/love-eyes-smiley.svg);
+	}
+	label input[type='range'].hearteyes::-moz-range-thumb {
+		background-image: url(/love-eyes-smiley.svg);
+	}
+
+	label input[type='range'].fire::-webkit-slider-thumb {
+		background-image: url(/fire-emoji.svg);
+	}
+	label input[type='range'].fire::-moz-range-thumb {
+		background-image: url(/fire-emoji.svg);
+	}
+
+	label input[type='range'].rocket::-webkit-slider-thumb {
+		background-image: url(/rocket-emoji.svg);
+		transform: scale(1.5);
+	}
+	label input[type='range'].rocket::-moz-range-thumb {
+		background-image: url(/rocket-emoji.svg);
+		transform: scale(1.5);
+	}
+
+	label input[type='range']:hover::-moz-range-thumb {
+		transform: scale(1.3);
+	}
+	label input[type='range']:hover::-webkit-slider-thumb {
+		transform: scale(1.3);
+	}
+
+	label input[type='range'].rocket:hover::-webkit-slider-thumb {
+		transform: scale(1.8);
+	}
+	label input[type='range'].rocket:hover::-moz-range-thumb {
+		transform: scale(1.8);
+	}
+</style>
+```
+
+</details>
+
+<details>
+<summary>De formulier code</summary>
+
+```JS
+<script lang="ts">
+	import { listen } from 'svelte/internal';
+	import Slider from './Slider.svelte';
+	let slider_concept: string;
+	let slider_proces: string;
+	let slider_creativity: string;
+	slider_concept = 'concept';
+	slider_proces = 'proces';
+	slider_creativity = 'creativity';
+
+	let slider_concept_value: number;
+	let slider_proces_value: number;
+	let slider_creativity_value: number;
+
+	// Make sure the total doesn't exceed 10
+	$: {
+		let total = slider_concept_value + slider_proces_value + slider_creativity_value;
+		if (total > 10) {
+			let excess = total - 10;
+			// Deduct the excess from the last changed slider
+			if (slider_concept_value >= excess) slider_concept_value -= excess;
+			else if (slider_proces_value >= excess) slider_proces_value -= excess;
+			else if (slider_creativity_value >= excess) slider_creativity_value -= excess;
+		}
+	}
+
+	function handleConceptSliderInput(event: CustomEvent<number>) {
+		slider_concept_value = event.detail;
+	}
+
+	function handleProcesSliderInput(event: CustomEvent<number>) {
+		slider_proces_value = event.detail;
+	}
+
+	function handleCreativitySliderInput(event: CustomEvent<number>) {
+		slider_creativity_value = event.detail;
+	}
+
+	const whiteStarSVGs = [
+		'/half-star-left-white.svg',
+		'/half-star-right-white.svg',
+		'/half-star-left-white.svg',
+		'/half-star-right-white.svg',
+		'/half-star-left-white.svg',
+		'/half-star-right-white.svg',
+		'/half-star-left-white.svg',
+		'/half-star-right-white.svg',
+		'/half-star-left-white.svg',
+		'/half-star-right-white.svg'
+	];
+
+	const yellowStarSVGs = [
+		'/half-star-left.svg',
+		'/half-star-right.svg',
+		'/half-star-left.svg',
+		'/half-star-right.svg',
+		'/half-star-left.svg',
+		'/half-star-right.svg',
+		'/half-star-left.svg',
+		'/half-star-right.svg',
+		'/half-star-left.svg',
+		'/half-star-right.svg'
+	];
+</script>
+```
+```html
+
+```
+</details>
+
+- Team members blok
+
+![image](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/91de4772-ff57-4cca-8cf8-82809e31f2e4)
+
+<details>
+<summary>Code</summary>
+
+```JS
+ <script lang="ts">
+	export const firstName: string = 'Sundous';
+	export const lastName: string = 'Kanaan';
+	export const location: string = 'Japan';
+	export const userImage: string = '/fire-emoji.svg';
+	export const education: string = 'CMD';
+
+	interface Rol {
+		id: number;
+		rol: string[];
+	}
+
+	let rolls: Rol[] = [
+		{ id: 1, rol: ['film', 'frontender'] },
+		{ id: 2, rol: ['UX/UI', 'frontender', 'designer'] }
+	];
+</script>
+```
+```html
+<li class="teamUser">
+	<a href="/">
+		<div>
+			<img src={userImage} alt="{firstName} {lastName} profile image" />
+		</div>
+		<div>
+			<span>
+				<h3>{firstName} {lastName}</h3>
+				<p>{location}</p>
+			</span>
+			<p>{education}</p>
+			<span>
+				<h3>Rol:</h3>
+				<ul>
+					<li>
+						{#each rolls as rol (rol.id)}
+							{#each rol.rol as userrol}
+								<p>{userrol}</p>
+							{/each}
+						{/each}
+					</li>
+				</ul>
+			</span>
+		</div>
+	</a>
+</li>
+```
+</details>
 
 </details>
 
