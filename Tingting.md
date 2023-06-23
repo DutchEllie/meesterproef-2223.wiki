@@ -212,8 +212,22 @@ Treehouse 14:00
 
 ### Maandag 19 juni 2023
 Feedback verwerken
+Beginnen met button components
 ***
 
 ### Dinsdag 20 juni 2023
+Thuisgewerkt
+Button components afgemaakt
+***
 
+### Woensdag 21 juni 2023
+Code review
+***
+
+### Donderdag 21 juni 2023
+Design review
+***
+
+### Vrijdag 21 juni 2023
+User card components
 ***
