@@ -215,8 +215,5 @@ Feedback verwerken
 ***
 
 ### Dinsdag 20 juni 2023
-https://codepen.io/dragonsake/pen/ExOypQZ
-
-![Button_research](https://github.com/DutchEllie/meesterproef-2223/assets/40611000/2db98a79-d06b-45d2-a5ca-c4cc90695cf8)
 
 ***
