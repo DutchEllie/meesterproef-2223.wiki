@@ -274,8 +274,7 @@ Voor het coderen van de "Challenge upload" pagina heb ik de volgende componenten
 Voor de beoordelingspagina heb ik de volgende componenten gemaakt:
 - Het beoordeling formulier
  
-![image](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/995de711-2b00-406a-a01a-e36e06edb652) 
-![image](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/883328e5-97d8-4500-aa89-fe241fa2bb21)
+![image](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/8cbae4c8-7f77-4251-a226-d397d44d4cdc)
 
 <details>
 <summary>De slider code</summary>
