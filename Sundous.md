@@ -95,22 +95,191 @@ Ik ben verheugd dat we officieel gestart zijn met het coderen. Ons hoofddoel is 
 
 Voor het coderen van de "Challenge upload" pagina heb ik de volgende componenten gemaakt om mijn hoofdpagina op te bouwen:
 - List van input
+
+<details>
+  <summary>code</summary>
+
+```JS
+<script lang="ts">
+	import { createEventDispatcher } from 'svelte';
+    import Buttons from "$lib/Buttons.svelte";
+
+	export let placeholder_Text = 'Enter item...';
+
+	let inputValue: string = '';
+	let itemList: string[] = [];
+
+	const dispatch = createEventDispatcher();
+
+	function addItem() {
+		if (inputValue) {
+			itemList = [...itemList, inputValue];
+			inputValue = '';
+		}
+	}
+
+	function removeItem(index: number) {
+		itemList = itemList.filter((_, i) => i !== index);
+	}
+</script>
+
+<div class="input-list">
+	<input type="text" class="input" placeholder={placeholder_Text} bind:value={inputValue} />
+	<button class="button" on:click={addItem}> + </button>
+</div>
+
+<ul class="item-list">
+	{#each itemList as item, i (itemList)}
+		<li class="item">
+			<span>{item}</span>
+			<button class="remove-button" on:click={() => removeItem(i)}> x </button>
+		</li>
+	{/each}
+</ul>
+
+```
+
+</details>
+
 - select menu
+
+<details>
+  <summary>code</summary>
+
+```JS
+<script lang="ts">
+	export let options: string[];
+</script>
+
+<select id="options">
+	{#each options as option}
+		<option value={option}>{option}</option>
+	{/each}
+</select>
+```
+
+</details>
+
 - input (text , url  , date)
+
+<details>
+  <summary>code</summary>
+
+```JS
+<script lang="ts">
+	export let placeholder_Text: string = 'Write somthing ...';
+
+	export let inputType: 'text' | 'date' | 'url' | 'textarea';
+</script>
+
+<input type={inputType} class={inputType} placeholder={placeholder_Text} />
+
+```
+
+</details>
+
+
 - textarea
+
+<details>
+  <summary>code</summary>
+
+```JS
+<script lang="ts">
+    export let placeholder:string;
+</script>
+
+<textarea name="textarea" id="textarea" cols="30" rows="5" placeholder={placeholder}></textarea>
+
+<style>
+    textarea{
+        padding: .5em;
+        font-size: 1em;
+    }
+</style>
+```
+
+</details>
+
 - Drag en Dropp
+
+<details>
+  <summary>code</summary>
+
+```JS
+<script lang="ts">
+	import { onMount } from 'svelte';
+
+	let droppedFiles: File[] = [];
+	let inputRef: HTMLInputElement;
+
+	function handleDragOver(event: DragEvent) {
+		event.preventDefault();
+	}
+
+	function handleDrop(event: DragEvent) {
+		event.preventDefault();
+		const files = Array.from(event.dataTransfer?.files || []);
+		droppedFiles = files;
+	}
+
+	function handleInputChange(event: Event) {
+		const files = Array.from((event.target as HTMLInputElement).files || []);
+		droppedFiles = files;
+	}
+
+	onMount(() => {
+		inputRef = document.getElementById('file-input') as HTMLInputElement;
+	});
+
+	export let DragType: 'image' | 'zip';
+</script>
+
+<div class="drop-area" on:dragover={handleDragOver} on:drop={handleDrop}>
+	{#if DragType === 'image'}
+		<img src="/image-icon.svg" alt="svg icon" />
+	{:else if DragType === 'zip'}
+		<img src="/folder-icon.svg" alt="svg icon" />
+	{/if}
+	<div>
+		<p>Drag and drop images, or</p>
+		<input class="file-input" type="file" on:change={handleInputChange} multiple />
+		<button class="browse-button" on:click={() => inputRef.click()}>Browse</button>
+	</div>
+
+	<div>
+		<p>Max 6MB each (12MB for video's)</p>
+
+		<ul>
+			<li>aspect ratio 16:9</li>
+			<li>Recommended size 1024x576</li>
+		</ul>
+	</div>
+</div>
+
+{#if droppedFiles.length > 0}
+	<ul class="file-list">
+		{#each droppedFiles as file}
+			<li>{file.name}</li>
+		{/each}
+	</ul>
+{/if}
+```
+
+</details>
 
 ![image](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/7a22000d-34a6-49a5-a1fe-6b516ad23083)
 
 
 Voor de beoordelingspagina heb ik de volgende componenten gemaakt:
-- Beoordeling formulier
+- Het beoordeling formulier
  
 ![image](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/995de711-2b00-406a-a01a-e36e06edb652) 
 ![image](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/883328e5-97d8-4500-aa89-fe241fa2bb21)
 
 <details>
 <summary>De slider code</summary>
+
 ```JS
 <script lang="ts">
 	export let titel: string;
