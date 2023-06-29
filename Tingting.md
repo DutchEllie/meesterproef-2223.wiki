@@ -149,7 +149,7 @@ Het concrete resultaat van deze opdracht is het ontwerp en de ontwikkeling van d
 
 Vanwege beperkingen in het openbaar vervoer heeft ons team ervoor gekozen om deze dag online samen te werken. We maakten gebruik van Microsoft Teams en Discord om te communiceren en taken toe te wijzen.
 
-Ik heb de persona's afgemaakt.
+Ik heb de persona's afgemaakt voor ons project. Deze persona's geven ons een duidelijk beeld van de doelgroep waar we te maken mee hebben. Ze helpen ons om beter te begrijpen wat de behoeften, doelen en uitdagingen zijn van onze doelgroep en stellen ons in staat om onze producten en diensten beter af te stemmen op hun wensen. 
 
 <img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/dcdf12c3-174f-4fac-b9d5-452ba6a23eeb" width="500" />
 
@@ -159,7 +159,7 @@ Ik heb de persona's afgemaakt.
 
 ### Dinsdag 06 juni 2023
 
-Ik heb wat custom properties aan de root van ons project toegevoegd. 
+Ik heb enkele custom properties aan de root van ons project toegevoegd. Deze maatwerkfuncties zorgen ervoor dat het werken aan ons project gemakkelijker wordt, omdat we nu de codes voor lettertypen en kleuren niet meer apart hoeven op te zoeken. Dit bespaart tijd en maakt het werk efficiënter.
 
 ```CSS
 :root{
