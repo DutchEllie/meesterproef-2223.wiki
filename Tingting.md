@@ -268,11 +268,32 @@ Ik heb medailles gemaakt in Adobe Illustrator. Challengehouders kunnen medailles
 
 ### Donderdag 08 juni 2023
 
+Ik heb me gericht op het verbeteren van de dashboardpagina. Ik heb meerdere schetsen gemaakt, waarbij ik verschillende lay-outs heb uitgeprobeerd. Daarnaast heb ik ook tijd besteed aan het onderzoeken van Svelte, een JavaScript-framework. Ik heb geprobeerd om een beter begrip van Svelte te krijgen en ben begonnen met het schrijven van code met behulp van dit framework. De volgende code heb ik gekopieerd om met Svelte aan de slag te gaan:
+
+```HTML
+<p>This is a paragraph.</p>
+
+<style>
+	p {
+		color: purple;
+		font-family: 'Comic Sans MS', cursive;
+		font-size: 2em;
+	}
+</style>
+```
+
+```HTML
+<p>This is another paragraph.</p>
+```
+
+Dit was het resultaat:
+![image](https://github.com/DutchEllie/meesterproef-2223/assets/40611000/070ef58f-742b-49c0-b93f-f41e950591e5)
+
 ***
 
 ### Vrijdag 09 juni 2023
 10:00 treehouse
-Planning voor maandag
+Planning maken voor maandag
 ***
 
 ## Week 3 Maandag 12 juni - 16 juni 2023
