@@ -227,6 +227,8 @@ Ik heb schetsen gemaakt van de dashboardpagina en feedbackpagina's. Deze schetse
 
 <img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/c0586a11-05e1-46c9-b70d-f996ef3c4896" width="500" />
 
+***
+
 Ik heb samen met Melvin gewerkt aan de dashboardpagina. Op deze pagina hebben we functionaliteiten toegevoegd, om challengehouders een overzicht te geven van belangrijke informatie en statistieken. Bijvoorbeeld, hoeveel deelnemers zich hebben aangemeld en hoeveel dat ter op zichte is van vorige week, hoeveel deelnemers al hun werk hebbben ingeleverd en hoeveel deelnemers al hun feedback hebben ontvangen.
 
 We hebben onze inspiratie gehaald uit deze Figma bestand:
