@@ -243,13 +243,14 @@ We hebben onze inspiratie gehaald uit dit Figma bestand:
 https://www.figma.com/file/8wguNi3W1ouBoneenavwsm/Dashboards-UI-Kit?type=design&node-id=0%3A668&mode=design&t=Y84FRrb0asAvUiye-1
 
 <img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/b664aee3-9ed6-4dc4-988f-9cb530bb76e9" width="300" />
+<br>
 
 Mijn inspiratie:
 
 https://www.google.com/search?q=dashboard&sxsrf=APwXEde2EDM_wJmI0MTvFZL2SvlpwihHmw:1686232418128&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjw5qmi6bP_AhXP_7sIHaqWB-IQ_AUoAXoECAEQAw&biw=1463&bih=691&dpr=1.75#imgrc=XNRhaYc55-VcYM
 
 <img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/38b353b6-9db0-4cf3-ae85-418f9db86831" width="300" />
-
+<br>
 Dit zijn onze schetsen:
 
 <img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/4d5c5807-9a3f-4cf0-89f8-7a539533243d" width="500" />
@@ -295,11 +296,12 @@ Dit was het resultaat:
 
 ![image](https://github.com/DutchEllie/meesterproef-2223/assets/40611000/070ef58f-742b-49c0-b93f-f41e950591e5)
 
+Bron: https://svelte.dev/tutorial/nested-components
+
 ***
 
 ### Vrijdag 09 juni 2023
-10:00 treehouse
-Planning maken voor maandag
+10:00 Treehouse. We hebben een bezoek gebracht aan de opdrachtgever en feedback ontvangen. Deze feedback heeft ons geholpen om een beter inzicht te krijgen in de verwachtingen van de opdrachtgever. Na het ontvangen van de feedback hebben we een planning opgesteld voor de werkzaamheden die op maandag moeten worden uitgevoerd. 
 ***
 
 ## Week 3 Maandag 12 juni - 16 juni 2023
