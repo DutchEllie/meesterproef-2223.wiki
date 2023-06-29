@@ -181,6 +181,8 @@ Ik heb de persona's afgemaakt voor ons project. Deze persona's geven ons een dui
 
 ### Dinsdag 06 juni 2023
 
+### Custom properties
+
 Ik heb enkele custom properties aan de root van ons project toegevoegd. Deze maatwerkfuncties zorgen ervoor dat het werken aan ons project gemakkelijker wordt, omdat we nu de codes voor lettertypen en kleuren niet meer apart hoeven op te zoeken. Dit bespaart tijd en maakt het werk efficiënter.
 
 ```CSS
@@ -213,6 +215,8 @@ Ik heb enkele custom properties aan de root van ons project toegevoegd. Deze maa
 
 ***
 
+### Profielpagina, aanmaakpagina en editpagina schetsen met Sundous
+
 Ik heb samen met Sundous gewerkt aan de profielpagina, challenge aanmaakpagina en editpagina in Figma. Nu kunnen gebruikers hun profiel beheren (hun challenges zien), challenges aanmaken en bestaande challenges bewerken.
 
 <img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/1cb2eb81-cc42-471c-8b5b-21720fe01b40" width="500" />
@@ -223,22 +227,29 @@ Ik heb samen met Sundous gewerkt aan de profielpagina, challenge aanmaakpagina e
 
 ### Woensdag 07 juni 2023
 
+### Schetsen van de dashboardpagina en feedbackpagina's
+
 Ik heb schetsen gemaakt van de dashboardpagina en feedbackpagina's. Deze schetsen dienen als conceptuele ontwerpen en visualiseren hoe de uiteindelijke pagina's eruit zullen zien en functioneren.
 
 <img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/c0586a11-05e1-46c9-b70d-f996ef3c4896" width="500" />
 
 ***
 
+### Dashboardpagina schetsen met Melvin
+
 Ik heb samen met Melvin gewerkt aan de dashboardpagina. Op deze pagina hebben we functionaliteiten toegevoegd, om challengehouders een overzicht te geven van belangrijke informatie en statistieken. Bijvoorbeeld, hoeveel deelnemers zich hebben aangemeld en hoeveel dat ter op zichte is van vorige week, hoeveel deelnemers al hun werk hebbben ingeleverd en hoeveel deelnemers al hun feedback hebben ontvangen.
 
-We hebben onze inspiratie gehaald uit deze Figma bestand:
+We hebben onze inspiratie gehaald uit dit Figma bestand:
 https://www.figma.com/file/8wguNi3W1ouBoneenavwsm/Dashboards-UI-Kit?type=design&node-id=0%3A668&mode=design&t=Y84FRrb0asAvUiye-1
 
 <img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/b664aee3-9ed6-4dc4-988f-9cb530bb76e9" width="500" />
 
+Dit zijn onze schetsen:
 <img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/4d5c5807-9a3f-4cf0-89f8-7a539533243d" width="500" />
 
-Medailles
+***
+
+### Medailles
 <img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/84be9bb8-432a-4d1d-9952-d52f4c954c2b" width="200" />
 <img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/ca193141-6ed9-4a1e-a4a8-acb5585de64d" width="200" />
 <img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/bebeff3b-0481-4d01-8dbe-8a9583e5b4cf" width="200" />
