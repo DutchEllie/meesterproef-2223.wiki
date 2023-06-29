@@ -32,19 +32,27 @@ The Institute of Creativity researches creativity and teaches people to increase
 
 On their digital platform they connect students, scholars, companies, designers, artists and specialists around the topic of creativity.
 
+***
+
 ### Missie
 
 To increase awareness about the importance of creativity and also provide people with the tools needed to increase their creativity.
 
 How? By sharing their knowledge, tools and skills with others.
 
+***
+
 ### Doelgroep
 
 TIOC's founders have an educational background and consequently, the platform has a strong focus on students
 and young professionals: those between 18-30 years old, who are eager to learn about creativity and work on their creative skills.
 
+***
+
 ### Design challenge
 Ontwerp en ontwikkel een ‘crowd storming functionaliteit’ voor het platform tioc.nl (strapi module), waarbij deelnemers kunnen meedoen aan design challenges en docenten en bedrijven/organisaties challenges kunnen uitzetten voor (project)onderwijs, studenten en professionals.
+
+***
 
 ### User stories
 Challenge houder:
@@ -199,6 +207,8 @@ Ik heb samen met Sundous gewerkt aan de profielpagina, challenge aanmaakpagina e
 
 ### Woensdag 07 juni 2023
 Dashboard
+
+https://www.figma.com/file/8wguNi3W1ouBoneenavwsm/Dashboards-UI-Kit?type=design&node-id=0%3A668&mode=design&t=Y84FRrb0asAvUiye-1
 <img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/4d5c5807-9a3f-4cf0-89f8-7a539533243d" width="500" />
 
 Medailles
