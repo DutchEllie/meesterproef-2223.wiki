@@ -13,7 +13,7 @@ Kick off meesterproef. Bij de meesterproef laat je zien wat je hebt geleerd tijd
 ***
 
 ### Woensdag 31 mei 2023
-Op bezoek bij de opdrachtgever en briefing gehad.
+We zijn onlangs op bezoek geweest bij de opdrachtgever en hebben een briefing gekregen over het project. Tijdens de bijeenkomst hebben we de projectdoelstellingen, vereisten en verwachtingen besproken. Dit heeft ons een duidelijk beeld gegeven van wat er van ons verwacht wordt en stelt ons in staat om gericht aan het project te werken.
 Locatie: T.T Neveritaweg 55.
 Tijd: 12:00.
 
@@ -68,6 +68,8 @@ Challenge houder:
 
 ### Agenda
 
+Dit is onze planning voor de komende weken:
+
 | Planning | Maandag | Dinsdag | Woensdag | Donderdag| Vrijdag |
 | -------- | ------- | ------- | -------- | -------- | ------- |
 | Week 1 | Pinksteren | 9:30 Kick off & 12:00 Treehouse | Zelfstandig werken | Zelfstandig werken | 12:00 TTH opdrachtgever komt op bezoek
@@ -79,9 +81,9 @@ Challenge houder:
 ***
 
 ### Donderdag 01 juni 2023
-Aan de debriefing begonnen
+We zijn begonnen met het opstellen van de debriefing. In deze debriefing zullen we de belangrijkste punten en inzichten van het project samenvatten. Het doel is om een evaluatie te maken en informatie te delen met alle betrokkenen.
 
-MoSCoW en requirements
+### MoSCoW en requirements
 Must have
 
 - [ ] Challengehouders kunnen in overleg met TIOC een challengepagina aanmaken.
@@ -108,7 +110,9 @@ Could have
 Won't and Wouldn't have
 - [ ] Werkende security voor bijdragen van deelnemers
 
-Pagina's 
+***
+
+### Pagina's 
 
 * Nieuwe challenge aanmaken.
 * Admin pagina waar je feedback en rating geeft en iemand laat winnen.
