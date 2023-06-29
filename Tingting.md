@@ -245,6 +245,7 @@ https://www.figma.com/file/8wguNi3W1ouBoneenavwsm/Dashboards-UI-Kit?type=design&
 <img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/b664aee3-9ed6-4dc4-988f-9cb530bb76e9" width="300" />
 
 Mijn inspiratie:
+
 https://www.google.com/search?q=dashboard&sxsrf=APwXEde2EDM_wJmI0MTvFZL2SvlpwihHmw:1686232418128&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjw5qmi6bP_AhXP_7sIHaqWB-IQ_AUoAXoECAEQAw&biw=1463&bih=691&dpr=1.75#imgrc=XNRhaYc55-VcYM
 
 <img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/38b353b6-9db0-4cf3-ae85-418f9db86831" width="300" />
@@ -296,10 +297,6 @@ Dit was het resultaat:
 
 Bron: https://svelte.dev/tutorial/nested-components
 
-### Svelte
-
-We hebben gekozen om met SvelteKit te werken, omdat het een nieuw en populair framework is dat veel aandacht trekt van bedrijven. Na de presentatie van Chanel tijdens een Weekly Nerd, waarin ze vertelde dat het bedrijf waar ze voor werkt SvelteKit gebruikt, waren we overtuigd van de voordelen ervan. Bovendien is SvelteKit toegankelijker voor beginners.
-
 ***
 
 ### Vrijdag 09 juni 2023
@@ -319,11 +316,7 @@ Feedback notes:
 
 ### Maandag 12 juni 2023
 
-Na een meeting met beide teams, is gebleken dat we onvoldoende hebben nagedacht over de structuur en inhoud van de pagina's. Om dit probleem op te lossen, hebben we besloten om alle benodigde pagina's op te schrijven met de bijbehorende functionaliteiten.
-
-<img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/2c34647e-5dcb-4d76-abff-4c9ecf4a925d" width="500" />
-
-Vervolgens hebben we besloten het volledige team te laten ontwerpen. Elk teamlid is nu verantwoordelijk voor het ontwerpen van de pagina's. De opdrachtgever komt om 16:00 langs op ons locatie om onze voortgang te bekijken en onze MiFi ontwerpen te beoordelen.
+Na een meeting met beide teams, is gebleken dat we onvoldoende hebben nagedacht over de structuur en inhoud van de pagina's. Om dit probleem op te lossen, hebben we besloten om het volledige team te laten ontwerpen. Elk teamlid is nu verantwoordelijk voor het ontwerpen van de pagina's. De opdrachtgever komt om 16:00 langs op ons locatie om onze voortgang te bekijken en onze MiFi ontwerpen te beoordelen.
 
 Feedback notities:
 * Veranderen van een challenge is tricky als er al submissions zijn
@@ -361,162 +354,16 @@ Vragenlijst opgesteld voor de opdrachtgever:
 ### Maandag 19 juni 2023
 Feedback verwerken
 Beginnen met button components
-
-Coaching gesprek met Sanne en live code
-
-<img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/c2c1c720-9e44-42a4-be6d-3db190250245" width="500" />
-
 ***
 
 ### Dinsdag 20 juni 2023
 Thuisgewerkt
-
-![Button_research](https://github.com/DutchEllie/meesterproef-2223/assets/40611000/31fb53af-641b-43d6-a1a2-66ec3003d86f)
-
-```HTML
-<button>ABOUT US</button>
-
-<button class="start-yellow">START</button>
-
-<button class="start-blue">START</button>
-
-<button class="start-grey">START</button>
-
-<button class="details">Details</button>
-
-<button class="view-yellow">View</button>
-
-<button class="view-grey">View</button>
-
-<button class="view-challenge">View challenge</button>
-
-<button class="edit">Edit</button>
-
-<button class="left"><</button>
-
-<button class="right">></button>
-  
-<button class="yes">v</button>
-  
-<button class="no">x</button>
-```
-
-```CSS
-button{
-  min-width: 12rem;
-  background-color: #21bde5;
-  color: #fff;
-  height: 5rem;
-  font-size: 1.6rem;
-  padding 1rem;
-  font-weight: 700;
-  outline: none;
-  border: none;
-}
-
-button:hover{
-  background-color: #32a5c3;
-}
-
-
-.start-yellow{
-  background-color: #F7CE46;
-  color: #000000;
-  min-width: 12rem;
-  height: 4rem;
-}
-
-.start-yellow:hover{
-  background-color: ;
-}
-
-.start-blue{
-  min-width: 12rem;
-  height: 4rem;
-}
-
-.start-grey{
-  background-color: #B1AFA9;
-  color: #000000;
-  min-width: 12rem;
-  height: 4rem;
-}
-
-.start-grey:hover{
-  background-color: ;
-}
-
-.details{
-  background-color: #F7CE46;
-  color: #000000;
-  min-width: 8rem;
-  height: 4rem;
-}
-
-.view-yellow{
-  background-color: #F7CE46;
-  color: #000000;
-  min-width: 10rem;
-  height: 4rem;
-}
-
-.view-grey{
-  background-color: #B1AFA9;
-  color: #000000;
-  min-width: 10rem;
-  height: 4rem;
-}
-
-.view-challenge{
-  background-color: #F7CE46;
-  color: #000000;
-  min-width: 16rem;
-  height: 4rem;
-}
-
-.edit{
-  min-width: 16rem;
-  height: 4rem;
-}
-
-.left{
-  min-width: 2rem;
-  height: 2rem;
-  background-color: #ffffff;
-  color: #000000;
-  border: 1px solid #000000;
-}
-
-.right{
-  min-width: 2rem;
-  height: 2rem;
-  background-color: #ffffff;
-  color: #000000;
-  border: 1px solid #000000;
-}
-
-.yes{
-  background-color: #38D248;
-  min-width: 10rem;
-  height: 4rem;
-}
-
-.no{
-  background-color: #FF3939;
-  min-width: 10rem;
-  height: 4rem;
-}
-```
-
+Button components afgemaakt
+https://www.angularjswiki.com/fontawesome/csscontentcode/
 ***
 
 ### Woensdag 21 juni 2023
 Code review
-
-Joost zei dat we dit kunnen gebruiken voor commits (om het leuk te houden)
-https://gitmoji.dev/
-
-Joost raadt aan om alles in het engels te doen/schrijven (dus bv ook design rationale)
 ***
 
 ### Donderdag 22 juni 2023
@@ -525,21 +372,11 @@ Design review
 
 ### Vrijdag 23 juni 2023
 User card components begonnen
+https://svelte.dev/tutorial/slots
 ***
 
 ### Maandag 26 juni 2023
 User card components afgemaakt
-
-Scroll to top
-
-function scroll() {
-        window.scrollTo({
-            top: 0,
-            behavior: 'smooth'
-        });
-    }
-
-<Buttons variant="up" handleClick={scroll}/>
 ***
 
 ### Dinsdag 27 juni 2023
@@ -552,10 +389,11 @@ Medals pagina
 ***
 
 ### Donderdag 29 juni 2023
-uploadedWork.svelte
+User card components
 ***
 
 
 ### Vrijdag 30 juni 2023
-User card components
+Eindpresentatie voor de opdrachtgever. 10:00 Theo Thijssenhuis. en EXPO.
+
 ***
