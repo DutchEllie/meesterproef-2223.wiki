@@ -916,6 +916,8 @@ Ik heb hier de code aangepast om een video review te maken als de link van een v
 ```
 </details>
 
+6- Zero state maken
+
 </details>
 
 # Reflectie:
