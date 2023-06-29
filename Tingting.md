@@ -368,6 +368,8 @@ Code review
 
 ### Donderdag 22 juni 2023
 Design review
+
+Vrijdag hebben we de beoordeling en daarna de expo. Bij de beoordeling zijn we er niet bij. Het project moet van zichzelf spreken.
 ***
 
 ### Vrijdag 23 juni 2023
