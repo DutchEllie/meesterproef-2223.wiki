@@ -379,6 +379,16 @@ https://svelte.dev/tutorial/slots
 
 ### Maandag 26 juni 2023
 User card components afgemaakt
+
+Scroll to top button and function
+function scroll() {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    }
+
+<Buttons variant="up" handleClick={scroll}/>
 ***
 
 ### Dinsdag 27 juni 2023
