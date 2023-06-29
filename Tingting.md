@@ -131,6 +131,12 @@ User stories
 
 ***
 
+### Svelte
+
+We hebben gekozen om met SvelteKit te werken, omdat het een nieuw en populair framework is dat veel aandacht trekt van bedrijven. Na de presentatie van Chanel tijdens een Weekly Nerd, waarin ze vertelde dat het bedrijf waar ze voor werkt SvelteKit gebruikt, waren we overtuigd van de voordelen ervan. Bovendien is SvelteKit toegankelijker voor beginners.
+
+***
+
 ### Vrijdag 02 juni 2023
 Debriefing afgerond
 Opdrachtgever bezoekt ons op het TTH.
@@ -296,12 +302,6 @@ Dit was het resultaat:
 ![image](https://github.com/DutchEllie/meesterproef-2223/assets/40611000/070ef58f-742b-49c0-b93f-f41e950591e5)
 
 Bron: https://svelte.dev/tutorial/nested-components
-
-***
-
-### Svelte
-
-We hebben gekozen om met SvelteKit te werken, omdat het een nieuw en populair framework is dat veel aandacht trekt van bedrijven. Na de presentatie van Chanel tijdens een Weekly Nerd, waarin ze vertelde dat het bedrijf waar ze voor werkt SvelteKit gebruikt, waren we overtuigd van de voordelen ervan. Bovendien is SvelteKit toegankelijker voor beginners.
 
 ***
 
