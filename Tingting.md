@@ -64,6 +64,10 @@ Challenge houder:
 4. Als challengehouder wil ik de bijdragen van de deelnemers kunnen beoordelen om uiteindelijk een uitslag te kunnen bepalen.
 5. Samen met TIOC wil ik de einduitslag kunnen publiceren en tegelijk de challenge daarmee promoten. Daarna zullen alle bijdragen van de deelnemers openbaar worden gezet op de TIOC website.
 
+***
+
+### Agenda
+
 | Planning | Maandag | Dinsdag | Woensdag | Donderdag| Vrijdag |
 | -------- | ------- | ------- | -------- | -------- | ------- |
 | Week 1 | Pinksteren | 9:30 Kick off & 12:00 Treehouse | Zelfstandig werken | Zelfstandig werken | 12:00 TTH opdrachtgever komt op bezoek
@@ -108,6 +112,8 @@ Pagina's
 
 * Nieuwe challenge aanmaken.
 * Admin pagina waar je feedback en rating geeft en iemand laat winnen.
+
+***
 
 User stories
 
