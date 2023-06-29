@@ -661,5 +661,262 @@ Deze week heb ik me gericht op het afronden van alle taken waaraan ik vorige wee
 
 ![feedback done2](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/530a3593-2a19-42df-9194-a923f45467f6)
 
+- De create challenge pagina:
+
+![creat](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/f68d721b-2b61-4601-93a3-1b00aa4cc78f)
+
+Ik heb 
+
+1- De components stijlen aangepast
+
+2- De buttons toegevoegd 
+
+3- De twee volgende staps gemaakt
+
+  - stap 1:
+
+![stap1](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/49965b58-cdb1-49c0-8e60-4b50ffda5812)
+
+  - stap 2:
+
+![stap2](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/0e6c98e3-4e4d-4617-a357-fa1bf350d910)
+
+  - stap 3:
+
+![stap3](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/eecd2319-216b-468c-8fa4-3dbc539b2249)
+
+  - stap 4:
+
+![stap4](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/54f6d570-253c-420c-b94a-36534fc0e8c9)
+
+4- De 3 soorten van de Listinput component aangepast
+
+<details>
+<summary>Zonder beschrijving</summary>
+
+<details>
+<summary>Code</summary>
+
+```TypeScript
+{#if variant === 'none'}
+	<div class="input-list">
+		<input
+			type="text"
+			class="input {inputType}"
+			placeholder={placeholderText}
+			bind:value={inputValue}
+			on:keydown={handleKeyDown}
+		/>
+		<button class="button" on:click={addItem}>
+			<img class="plus" src="/plus-icon.svg" alt="Plus icon" />
+		</button>
+	</div>
+
+	<ul class="item-list">
+		{#each itemList as item, i}
+			<li class="item">
+				<p>🗸 {item}</p>
+				<button class="remove-button" on:click={() => removeItem(i)}>
+					<img src="/x-icon.svg" alt="X icon" />
+				</button>
+			</li>
+		{/each}
+	</ul>
+{/if}
+
+```
+</details>
+
+</details>
+
+
+<details>
+<summary>Met tekstbeschrijving</summary>
+
+<details>
+<summary>Code</summary>
+
+```
+{#if variant === 'text'}
+	<div class="input-list">
+		<span class="listWithDescription_container">
+			<input
+				type="text"
+				class="input"
+				placeholder={placeholderText}
+				bind:value={inputValue}
+				on:keydown={handleKeyDown}
+			/>
+			<input
+				type="text"
+				class="input"
+				placeholder={placeholderDescription}
+				bind:value={descriptionInputValue}
+				on:keydown={handleKeyDown}
+			/>
+		</span>
+		<button class="button" on:click={addItem}>
+			<img class="plus" src="/plus-icon.svg" alt="Plus icon" />
+		</button>
+	</div>
+
+	<ul class="item-list">
+		{#each itemList as item, i}
+			<li class="item Description">
+				<span>
+					{#if typeof item === 'object'}
+						<p>🗸 {item.inputValue}</p>
+						{#if item.descriptionInputValue}
+							<p>{item.descriptionInputValue}</p>
+						{/if}
+					{:else}
+						<p>{item}</p>
+					{/if}
+				</span>
+
+				<button class="remove-button" on:click={() => removeItem(i)}>
+					<img src="/x-icon.svg" alt="X icon" />
+				</button>
+			</li>
+		{/each}
+	</ul>
+{/if}
+
+```
+</details>
+
+</details>
+
+<details>
+<summary>Met linkbeschrijving</summary>
+
+Ik heb hier de code aangepast om een video review te maken als de link van een video is anders gaat het als link verschijnen
+
+<details>
+<summary>Code</summary>
+
+```TypeScript
+{#if variant === 'link'}
+	<div class="input-list">
+		<span class="listWithDescription_container">
+			<input
+				type="text"
+				class="input"
+				placeholder={placeholderText}
+				bind:value={inputValue}
+				on:keydown={handleKeyDown}
+			/>
+			<input
+				type="url"
+				class="input"
+				placeholder={placeholderDescription}
+				bind:value={descriptionInputValue}
+				on:keydown={handleKeyDown}
+			/>
+		</span>
+		<button class="button" on:click={addItem}
+			><img class="plus" src="/plus-icon.svg" alt="Plus icon" /></button
+		>
+	</div>
+
+	<ul class="item-list {(checkInputLink = 'video' ? 'link' : '')}">
+		{#each itemList as item, i}
+			{#if typeof item === 'object' && linkPattern.test(item.descriptionInputValue)}
+				<li class="item Description {(checkInputLink = 'video' ? 'link' : '')}">
+					<span>
+						<p>🗸 {item.inputValue}</p>
+						{#if videoLinkPattern.test(item.descriptionInputValue)}
+							<iframe src={item.descriptionInputValue} title="youtube link" frameborder="0" />
+						{:else if linkPattern.test(item.descriptionInputValue)}
+							<a href={item.descriptionInputValue} target="_blank">{item.descriptionInputValue}</a>
+						{/if}
+					</span>
+
+					<button class="remove-button" on:click={() => removeItem(i)}>
+						<img src="/x-icon.svg" alt="X icon" />
+					</button>
+				</li>
+			{/if}
+		{/each}
+	</ul>
+{/if}
+```
+</details>
+
+<details>
+<summary>Het list maken event</summary>
+
+```TypeScript
+	function addItem() {
+		if (inputValue && descriptionInputValue) {
+			let newItem: string | Item | undefined = undefined;
+
+			if (variant === 'link') {
+				if (videoLinkPattern.test(descriptionInputValue)) {
+					// Video link item
+					if (!embedVideoLinkPattern.test(descriptionInputValue)) {
+						const embedLink = convertToEmbedLink(descriptionInputValue);
+						newItem = {
+							inputValue,
+							descriptionInputValue: embedLink
+						};
+						checkInputLink = 'video';
+					} else {
+						newItem = {
+							inputValue,
+							descriptionInputValue
+						};
+						checkInputLink = 'video';
+					}
+				} else if (linkPattern.test(descriptionInputValue)) {
+					// Regular link item
+					newItem = {
+						inputValue,
+						descriptionInputValue
+					};
+					checkInputLink = 'webLink';
+				} else {
+					// Not a link item
+					newItem = {
+						inputValue,
+						descriptionInputValue
+					};
+					checkInputLink = 'text';
+				}
+			} else if (variant === 'text') {
+				// Text item
+				newItem = {
+					inputValue,
+					descriptionInputValue
+				};
+				checkInputLink = 'text';
+			}
+
+			if (newItem) {
+				itemList = [...itemList, newItem];
+			}
+
+			inputValue = '';
+			descriptionInputValue = '';
+		} else {
+			// None variant item
+			if (inputValue) {
+				itemList = [...itemList, inputValue];
+				inputValue = '';
+				descriptionInputValue = '';
+				checkInputLink = 'none';
+			}
+		}
+	}
+```
+</details>
+
+5- De feedback pagina bouwen en de grid van het aanpassen
+
+![image](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/3b528f63-a834-46cc-a51b-965ff19d51f2)
+![image](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/c7d57585-e61c-4cf5-9991-9ad1ad13025e)
+
+
+ 
 
 </details>
