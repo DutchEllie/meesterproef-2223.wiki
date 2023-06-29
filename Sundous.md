@@ -89,7 +89,7 @@ Het beoordelingsgesprek met de klant was positief en hij was tevreden met ons we
 
 </details>
 
-<details open>
+<details>
 <summary><h1>Week 4</h1></summary>
 Ik ben verheugd dat we officieel gestart zijn met het coderen. Ons hoofddoel is nu om onze ontwerpen om te zetten naar functionele codepagina's. Eerst hebben we een vergadering gehad om de rollen te bespreken en te bepalen wie verantwoordelijk zal zijn voor welk gedeelte van het project.
 
@@ -650,8 +650,15 @@ Voor de beoordelingspagina heb ik de volgende componenten gemaakt:
 
 </details>
 
-<details>
+<details open>
 <summary><h1>Week 5</h1></summary>
+
+Dit is de laatste werkweek waarin we alles moeten voltooien en aan het einde van de week ons werk moeten indienen.
+Deze week heb ik me gericht op het afronden van alle taken waaraan ik vorige week heb gewerkt.
+
+- De feedback formulier af maken met simpele animatie als een persoon heeft 5 steren gehaald.
+
+![feedback done2](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/530a3593-2a19-42df-9194-a923f45467f6)
 
 
 </details>
