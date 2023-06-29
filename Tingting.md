@@ -300,13 +300,34 @@ Bron: https://svelte.dev/tutorial/nested-components
 ***
 
 ### Vrijdag 09 juni 2023
-10:00 Treehouse. We hebben een bezoek gebracht aan de opdrachtgever en feedback ontvangen. Deze feedback heeft ons geholpen om een beter inzicht te krijgen in de verwachtingen van de opdrachtgever. Na het ontvangen van de feedback hebben we een planning opgesteld voor de werkzaamheden die op maandag moeten worden uitgevoerd. 
+10:00 Treehouse. We hebben een bezoek gebracht aan de opdrachtgever en feedback ontvangen. Deze feedback heeft ons geholpen om een beter inzicht te krijgen in de verwachtingen van de opdrachtgever. Na het ontvangen van de feedback hebben we een planning opgesteld voor de werkzaamheden die op maandag moeten worden uitgevoerd.
+
+Feedback notes:
+* Ze willen ons scherper zetten als teams
+* Ontwerp zou verder moeten zijn, tempo moet hoger
+* We moeten goed bedenken wat op elk scherm komt
+* Laat zien dat er veel is gewerkt (procesboek)
+* Notificatie dat er iemand iets heeft ingeleverd, zodat je dat kan reviewen
+* Snel designs kunnen accepteren/afwijzen (net als Tinder)
+
 ***
 
 ## Week 3 Maandag 12 juni - 16 juni 2023
 
 ### Maandag 12 juni 2023
-Brainstormen
+
+Na een meeting met beide teams, is gebleken dat we onvoldoende hebben nagedacht over de structuur en inhoud van de pagina's. Om dit probleem op te lossen, hebben we besloten om het volledige team te laten ontwerpen. Elk teamlid is nu verantwoordelijk voor het ontwerpen van de pagina's. De opdrachtgever komt om 16:00 langs op ons locatie om onze voortgang te bekijken en onze MiFi ontwerpen te beoordelen.
+
+Feedback notities:
+* Veranderen van een challenge is tricky als er al submissions zijn
+* Absolute aantallen bij de entries percentages
+* Bij de new participants grafiek, daar kan ook de entries grafiek ingezet worden
+* Test de usecases voor de getallen op de detailpagina
+* Published status: zoek een icon voor die status
+* Challenge detailpagina: maak een headertje boven de beoordeelknopjes
+* Cancel challenge button
+* Extensive feedback: slider in plaats van knoppen (meer kleuren, cooler maken en geef super een echte waarde)
+
 ***
 
 ### Dinsdag 13 juni 2023
@@ -319,10 +340,15 @@ Brainstormen
 
 ### Donderdag 15 juni 2023
 
+Vragenlijst opgesteld voor de opdrachtgever:
+* Opgeslagen en nominees of alleen nominees. Nominees zijn maximaal 6
+* Waarop wilt u allemaal kunnen beoordelen? Hoe wil je feedback geven?
+* Bij de challenge dashboard hebben we 2 buttons: view en share. Willen we 3 buttons view, edit en share?
+
 ***
 
 ### Vrijdag 16 juni 2023
-Treehouse 14:00
+14:00 Treehouse. We hebben een bezoek gebracht aan de opdrachtgever en feedback ontvangen. De opdrachtgever was dit keer zeer tevreden over de designs. 
 ***
 
 ### Maandag 19 juni 2023
@@ -339,10 +365,32 @@ Button components afgemaakt
 Code review
 ***
 
-### Donderdag 21 juni 2023
+### Donderdag 22 juni 2023
 Design review
 ***
 
-### Vrijdag 21 juni 2023
+### Vrijdag 23 juni 2023
+User card components begonnen
+***
+
+### Maandag 26 juni 2023
+User card components afgemaakt
+***
+
+### Dinsdag 27 juni 2023
+User card components veranderd
+Medals pagina
+***
+
+### Woensdag 28 juni 2023
+Medals pagina
+***
+
+### Donderdag 29 juni 2023
+User card components
+***
+
+
+### Vrijdag 30 juni 2023
 User card components
 ***
