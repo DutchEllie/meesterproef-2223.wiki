@@ -184,3 +184,32 @@ De opdracht zoals door school gegeven is een development opdracht en zo wordt he
 
 We hebben tijdens het gesprek met Vasilis veel meer inzicht gekregen in wat we moesten doen.
 Hieruit kwam als belangrijkste punt dat er geen design aangeleverd moet worden, maar dat we een design in de browser moeten maken, in plaats van in Figma.
+
+## Week 5
+
+Week vijf is de laatste week van de meesterproef.
+In deze week hebben we een paar dingetjes afgemaakt en wat verfijnt wat we hadden.
+Het fixen van de styling, responsiveness toepassen waar het nog nodig was en het afmaken van de flow van de applicatie.
+
+Ik heb ook uitzonderlijk veel tech-support gespeeld voor de gehele groep wanneer het aankwam op Git.
+De meesten konden ondertussen wel redelijk overweg met SvelteKit (wel is het jammer dat ChatGPT heel slecht is in SvelteKit en heel veel broken code genereerd), maar Git is voor een aantal mensen nog steeds magie.
+Dit vond ik geen probleem, want ik was toch altijd op school.
+
+Verder heb ik deze week niet super veel gedaan, mijn motivatie was echt super laag geworden en er was niet super veel nog te doen.
+
+## Conclusie meesterproef
+
+De meesterproef was voor mij een nuttig project waar ik voornamelijk heb geleerd hoe je moet werken voor een opdrachtgever.
+Ik kon mijn skills in code toepassen om een aantal mooie componenten te maken en om iedereen te helpen om een nieuw framework in een korte tijd te leren.
+Ook was het managen van het project een beetje in mijn handen na het gesprek met de opdrachtgever in week 2.
+Ik heb al ervaring met het managen van projecten, en hoewel dit niet mijn persoonlijk sterkste punt is, heb ik het toch (met hulp van Jeffrey) kunnen doen.
+
+## Conclusie minor
+
+De meesterproef was een goede afsluiting van de minor, waar ik de skills die ik tijdens de minor heb geleerd heb kunnen toepassen in een echte opdracht.
+Ik kom vanuit een puur technische ICT-opleiding, dus mijn achtergrondkennis op het gebied van design en web development was duidelijk minder dan mijn studiegenoten bij deze minor.
+Door mijn achterstand in dit gebied heb ik wel heel veel geleerd over web development en over het designproces van een website, over UX en over de technologieën die aan bod komen bij frontend development.
+
+Ik ging deze minor in met als reden dat ik web development als hobby wel leuk vind, en dat is nog steeds mijn insteek.
+Ik ben veel technischer aangelegd en vind dat ook veel leuker, maar iedereen heeft wel eens een cool idee dat een GUI nodig heeft.
+Uiteindelijk ben ik blij dat ik deze minor heb mogen doen en dat ik een hoop heb kunnen leren.
