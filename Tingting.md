@@ -222,7 +222,12 @@ Ik heb samen met Sundous gewerkt aan de profielpagina, challenge aanmaakpagina e
 ***
 
 ### Woensdag 07 juni 2023
-Dashboard
+
+Ik heb schetsen gemaakt van de dashboardpagina en feedbackpagina's. Deze schetsen dienen als conceptuele ontwerpen en visualiseren hoe de uiteindelijke pagina's eruit zullen zien en functioneren.
+
+<img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/c0586a11-05e1-46c9-b70d-f996ef3c4896" width="200" />
+
+Ik heb samen met Melvin gewerkt aan de dashboardpagina. Op deze pagina hebben we functionaliteiten toegevoegd, om challengehouders een overzicht te geven van belangrijke informatie en statistieken. Bijvoorbeeld, hoeveel deelnemers zich hebben aangemeld en hoeveel dat ter op zichte is van vorige week, hoeveel deelnemers al hun werk hebbben ingeleverd en hoeveel deelnemers al hun feedback hebben ontvangen.
 
 https://www.figma.com/file/8wguNi3W1ouBoneenavwsm/Dashboards-UI-Kit?type=design&node-id=0%3A668&mode=design&t=Y84FRrb0asAvUiye-1
 <img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/4d5c5807-9a3f-4cf0-89f8-7a539533243d" width="500" />
