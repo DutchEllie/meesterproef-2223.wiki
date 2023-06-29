@@ -14,7 +14,9 @@ Kick off meesterproef. Bij de meesterproef laat je zien wat je hebt geleerd tijd
 
 ### Woensdag 31 mei 2023
 We zijn onlangs op bezoek geweest bij de opdrachtgever en hebben een briefing gekregen over het project. Tijdens de bijeenkomst hebben we de projectdoelstellingen, vereisten en verwachtingen besproken. Dit heeft ons een duidelijk beeld gegeven van wat er van ons verwacht wordt en stelt ons in staat om gericht aan het project te werken.
+
 Locatie: T.T Neveritaweg 55.
+
 Tijd: 12:00.
 
 Product Owners: Bart-Jan Steerenberg, Nauko Leong en Anneloes van Gaalen
