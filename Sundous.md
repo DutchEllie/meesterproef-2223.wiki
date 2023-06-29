@@ -689,7 +689,12 @@ Ik heb
 
 ![stap4](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/54f6d570-253c-420c-b94a-36534fc0e8c9)
 
-4- De 3 soorten van de Listinput component aangepast
+4- De feedback pagina bouwen en de grid van het aanpassen
+
+![image](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/3b528f63-a834-46cc-a51b-965ff19d51f2)
+![image](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/c7d57585-e61c-4cf5-9991-9ad1ad13025e)
+
+5- De 3 soorten van de Listinput component aangepast
 
 <details>
 <summary>Zonder beschrijving</summary>
@@ -910,13 +915,5 @@ Ik heb hier de code aangepast om een video review te maken als de link van een v
 	}
 ```
 </details>
-
-5- De feedback pagina bouwen en de grid van het aanpassen
-
-![image](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/3b528f63-a834-46cc-a51b-965ff19d51f2)
-![image](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/c7d57585-e61c-4cf5-9991-9ad1ad13025e)
-
-
- 
 
 </details>
