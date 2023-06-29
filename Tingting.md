@@ -211,6 +211,8 @@ Ik heb enkele custom properties aan de root van ons project toegevoegd. Deze maa
 }
    ```
 
+***
+
 Ik heb samen met Sundous gewerkt aan de profielpagina, challenge aanmaakpagina en editpagina in Figma. Nu kunnen gebruikers hun profiel beheren (hun challenges zien), challenges aanmaken en bestaande challenges bewerken.
 
 <img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/1cb2eb81-cc42-471c-8b5b-21720fe01b40" width="500" />
