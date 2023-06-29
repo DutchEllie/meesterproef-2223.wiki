@@ -361,6 +361,11 @@ Vragenlijst opgesteld voor de opdrachtgever:
 ### Maandag 19 juni 2023
 Feedback verwerken
 Beginnen met button components
+
+Coaching gesprek met Sanne en live code
+
+<img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/c2c1c720-9e44-42a4-be6d-3db190250245" width="500" />
+
 ***
 
 ### Dinsdag 20 juni 2023
@@ -507,6 +512,11 @@ button:hover{
 
 ### Woensdag 21 juni 2023
 Code review
+
+Joost zei dat we dit kunnen gebruiken voor commits (om het leuk te houden)
+https://gitmoji.dev/
+
+Joost raadt aan om alles in het engels te doen/schrijven (dus bv ook design rationale)
 ***
 
 ### Donderdag 22 juni 2023
@@ -519,6 +529,17 @@ User card components begonnen
 
 ### Maandag 26 juni 2023
 User card components afgemaakt
+
+Scroll to top
+
+function scroll() {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    }
+
+<Buttons variant="up" handleClick={scroll}/>
 ***
 
 ### Dinsdag 27 juni 2023
@@ -531,7 +552,7 @@ Medals pagina
 ***
 
 ### Donderdag 29 juni 2023
-User card components
+uploadedWork.svelte
 ***
 
 
