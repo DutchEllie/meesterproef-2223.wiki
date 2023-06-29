@@ -651,7 +651,7 @@ Voor de beoordelingspagina heb ik de volgende componenten gemaakt:
 
 </details>
 
-<details open>
+<details>
 <summary><h1>Week 5</h1></summary>
 
 Dit is de laatste werkweek waarin we alles moeten voltooien en aan het einde van de week ons werk moeten indienen.
@@ -917,3 +917,5 @@ Ik heb hier de code aangepast om een video review te maken als de link van een v
 </details>
 
 </details>
+
+# Reflectie:
