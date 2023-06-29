@@ -244,6 +244,12 @@ https://www.figma.com/file/8wguNi3W1ouBoneenavwsm/Dashboards-UI-Kit?type=design&
 
 <img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/b664aee3-9ed6-4dc4-988f-9cb530bb76e9" width="300" />
 
+Mijn inspiratie:
+
+https://www.google.com/search?q=dashboard&sxsrf=APwXEde2EDM_wJmI0MTvFZL2SvlpwihHmw:1686232418128&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjw5qmi6bP_AhXP_7sIHaqWB-IQ_AUoAXoECAEQAw&biw=1463&bih=691&dpr=1.75#imgrc=XNRhaYc55-VcYM
+
+<img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/38b353b6-9db0-4cf3-ae85-418f9db86831" width="300" />
+
 Dit zijn onze schetsen:
 
 <img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/4d5c5807-9a3f-4cf0-89f8-7a539533243d" width="500" />
@@ -251,6 +257,9 @@ Dit zijn onze schetsen:
 ***
 
 ### Medailles
+
+Ik heb medailles gemaakt in Adobe Illustrator. Challengehouders kunnen medailles geven aan deelnemers. Het beste idee/concept krijgt een gouden medaille, de tweede krijgt een zilveren medaille en als derde een bronze medaille.
+
 <img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/84be9bb8-432a-4d1d-9952-d52f4c954c2b" width="200" />
 <img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/ca193141-6ed9-4a1e-a4a8-acb5585de64d" width="200" />
 <img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/bebeff3b-0481-4d01-8dbe-8a9583e5b4cf" width="200" />
