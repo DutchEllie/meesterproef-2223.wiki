@@ -40,6 +40,7 @@ Sinds ik de basis ben gaan leren over Svelte en hoe ik in principe met hem om ka
 ![image](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/89f4b24c-6e97-465a-a943-f10ae1b81cc3)
 
 Daarna ben ik begonnen met het omzetten van de profiel pagina van de challenger van het design naar de code.
+
 ![image](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/e9e68372-ebb5-4732-874b-dcfdf2a0af85)
 
 Omdat we niet veel pagina's hadden om aan te werken, werd mijn werk hier gedaan. Door mijn aanwezigheid op Cssday kon ik niet aanwezig zijn bij de review met de opdrachtgever. Dus ik wist van mijn teamleden dat de klant niet helemaal tevreden was en dat was niet wat hij wilde, dus moesten we in een grotere volgorde werken, van wireframes tot hifi-prototype.
