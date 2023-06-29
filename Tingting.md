@@ -389,7 +389,7 @@ Medals pagina
 ***
 
 ### Donderdag 29 juni 2023
-User card components
+uploadedWork.svelte (component van deelnemers team) toegevoegd aan onze pagina
 ***
 
 
