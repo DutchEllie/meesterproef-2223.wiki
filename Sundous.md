@@ -1,4 +1,4 @@
-# [notion versie](https://www.notion.so/Crowd-Storming-PB-294df19cf6324264992c356532aa3674?pvs=4)
+# [Notion versie](https://www.notion.so/Crowd-Storming-PB-294df19cf6324264992c356532aa3674?pvs=4)
 
 # Leer doelen
 1. Svelte-framework leren
@@ -921,7 +921,26 @@ Ik heb hier de code aangepast om een video review te maken als de link van een v
 
 6- Zero state maken
 
+![zero-state](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/a46b0a18-ecac-411a-a390-766836a2b1d0)
+
+![zero-state](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/6a3b1402-6feb-4d5d-802d-8b73121f54d2)
+
+![zero-state-pc](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/ef978a88-6e44-4305-a764-408ec335a65d)
+
 </details>
 
 
 # Reflectie:
+
+De missie was vanaf het begin boeiend en ik ben verheugd dat ik erbij betrokken was. In het begin was het een uitdaging om de exacte wensen van de klant te begrijpen, omdat ze nogal vaag waren. Bovendien hebben we een fout gemaakt door geen vragen voor te bereiden om verduidelijking te krijgen, wat resulteerde in een langzame start. Maar zodra we een volledig begrip hadden van de vereisten van de klant, werd ons werk consistenter en gestroomlijnder.
+
+Ik ben blij met alles wat ik heb kunnen leren tijdens het werken aan deze opdracht. Ik leerde nieuwe dingen in het gebruik van figma, leerde git beter te gebruiken en leerde over TypeScript en Sveltekit. Ik vond het gewoon leuk om Sveltekit te leren. Het gebruik ervan en de integratie van TypeScript was als magie. Het gebruik van componenten maakt het werken als een team soepeler en vermindert de noodzaak om soortgelijke codeopdrachten te herhalen.
+
+Ik ben een beetje verdrietig dat we ons werk niet konden koppelen aan echte gegevens van de API omdat de taak te groot was om in 4 weken te voltooien, maar ik hoop dat ons werk echt wordt gebruikt op de hoofdsite van de klant, want ik zou voelen daar erg trots op.
+
+## Leer doelen
+
+1. Svelte-framework leren ✔️
+2. Over TypeScript leren ✔️
+3. UI states ontwerpen/coderen ✔️
+4. Nieuwe dingen leren over figma ✔️
