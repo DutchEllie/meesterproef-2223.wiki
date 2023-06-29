@@ -147,7 +147,9 @@ Het concrete resultaat van deze opdracht is het ontwerp en de ontwikkeling van d
 ## Week 2 Maandag 5 juni 2023 - 9 juni 2023
 
 ### Maandag 05 juni 2023
-Online gewerkt, omdat het team niet offline samen kon komen door het openbaar vervoer.
+
+Vanwege beperkingen in het openbaar vervoer heeft ons team ervoor gekozen om deze dag online samen te werken. We maakten gebruik van Microsoft Teams en Discord om te communiceren en taken toe te wijzen.
+
 Ik heb de persona's afgemaakt.
 
 <img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/dcdf12c3-174f-4fac-b9d5-452ba6a23eeb" width="500" />
@@ -157,6 +159,37 @@ Ik heb de persona's afgemaakt.
 ***
 
 ### Dinsdag 06 juni 2023
+
+Ik heb wat custom properties aan de root van ons project toegevoegd. 
+
+```CSS
+:root{
+    --optima: Optima;
+    --gray-font: #73738C;
+    --blue-button: #21BDE5;
+    --theme-color: #F7CE46;
+    --theme-color-secondary: #FFF19D;
+    --theme-secondary:#32A5C3;
+    --primary300b: #BAE4E8;
+    --black: #000000;
+    --white: #ffffff;
+    --shadow-color: rgba(0, 0, 0, 0.199);
+    --shadow-button: 0 0 .5em var(--shadow-color);
+    --padding-button: .5em 1em;
+    --shadow-cards: 2px 2px 8px rgba(0, 0, 0, 0.1), 2px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+@font-face {
+    font-family: "Optima";
+    src: url('/fonts/optima_bold.woff') format('woff'),
+         url('/fonts/optima_bold.woff2') format('woff2'),
+         url('/fonts/optima_regular.woff') format('woff'),
+         url('/fonts/optima_regular.woff2') format('woff2'),
+         url('/fonts/optima_italic.woff') format('woff'),
+         url('/fonts/optima_italic.woff2') format('woff2');
+}
+   ```
+
 Samen met Sundous hebben we de profiel pagina, challenge aanmaak pagina gemaakt en de edit pagina.
 
 <img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/1cb2eb81-cc42-471c-8b5b-21720fe01b40" width="500" />
