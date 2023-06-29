@@ -115,7 +115,6 @@ Opdrachtgever bezoekt ons op het TTH.
 Begin gemaakt met persona's
 
 ```
-```
 Beste Bart-Jan Steerenberg,
 
 Hierbij ontvang je de debriefing voor de opdracht van The Institute Of Creativity (TIOC) betreffende het ontwerp en de ontwikkeling van een 'crowd storming functionaliteit' voor het platform tioc.nl. Met deze functionaliteit kunnen deelnemers meedoen aan design challenges en kunnen docenten, bedrijven en organisaties challenges uitzetten voor (project)onderwijs, studenten en professionals.
