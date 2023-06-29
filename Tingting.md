@@ -245,7 +245,7 @@ https://www.figma.com/file/8wguNi3W1ouBoneenavwsm/Dashboards-UI-Kit?type=design&
 <img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/b664aee3-9ed6-4dc4-988f-9cb530bb76e9" width="500" />
 
 Dit zijn onze schetsen:
-<img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/4d5c5807-9a3f-4cf0-89f8-7a539533243d" width="500" />
+<img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/4d5c5807-9a3f-4cf0-89f8-7a539533243d" width="300" />
 
 ***
 
