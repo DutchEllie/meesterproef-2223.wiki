@@ -26,6 +26,8 @@ Presentatie: https://docs.google.com/presentation/d/1ndBcrWcRLQTAELbnXX1Z3ZvhLRQ
 
 Figma: https://www.figma.com/file/teVrkF3Apm9vamjNJAylUo/Crowdfunding-Landing-Page---Exploration-(Community)?type=design&node-id=0%3A1&t=YcHDV7IceFlkKZLJ-1
 
+***
+
 ### What is TIOC
 
 The Institute of Creativity researches creativity and teaches people to increase their creativity through skills training, sprints, creativity training, creativity consultancy, crowd storming, design challenges and educational advice.
