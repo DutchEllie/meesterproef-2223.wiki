@@ -923,7 +923,7 @@ Ik heb hier de code aangepast om een video review te maken als de link van een v
 
 ![zero-state](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/a46b0a18-ecac-411a-a390-766836a2b1d0)
 
-![zero-state](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/6a3b1402-6feb-4d5d-802d-8b73121f54d2)
+![zero-state-mob](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/2551aeca-8828-4904-ac07-cbe813344b9c)
 
 ![zero-state-pc](https://github.com/DutchEllie/meesterproef-2223/assets/94317411/ef978a88-6e44-4305-a764-408ec335a65d)
 
