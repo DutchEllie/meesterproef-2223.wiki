@@ -537,7 +537,7 @@ https://svelte.dev/tutorial/slots
 ***
 
 ### Maandag 26 juni 2023
-Ik heb de usercard component afgemaakt door skills en sterren toe te voegen.
+Ik heb de usercard component afgemaakt door skills en sterren toe te voegen. Daarnaast heb ik een scroll to top button gemaakt.
 
 ```ts
 interface Rol {
@@ -609,14 +609,19 @@ const yellowStarSVGs = [
 ***
 
 Scroll to top button and function
+
+```js
 function scroll() {
         window.scrollTo({
             top: 0,
             behavior: 'smooth'
         });
     }
+```
 
+```HTML
 <Buttons variant="up" handleClick={scroll}/>
+```
 ***
 
 ### Dinsdag 27 juni 2023
