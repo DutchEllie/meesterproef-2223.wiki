@@ -541,59 +541,59 @@ Ik heb de usercard component afgemaakt door skills en sterren toe te voegen.
 
 ```ts
 interface Rol {
-		id: number;
-		rol: string[];
-	}
+	id: number;
+	rol: string[];
+}
 
 let rolls: Rol[] = [
-		{ id: 1, rol: ['film', 'frontender'] },
-		{ id: 2, rol: ['UX/UI', 'frontender', 'designer'] }
-	];
+	{ id: 1, rol: ['film', 'frontender'] },
+	{ id: 2, rol: ['UX/UI', 'frontender', 'designer'] }
+];
 
 const whiteStarSVGs = [
-		'/half-star-left-white.svg',
-		'/half-star-right-white.svg',
-		'/half-star-left-white.svg',
-		'/half-star-right-white.svg',
-		'/half-star-left-white.svg',
-		'/half-star-right-white.svg',
-		'/half-star-left-white.svg',
-		'/half-star-right-white.svg',
-		'/half-star-left-white.svg',
-		'/half-star-right-white.svg'
-	];
+	'/half-star-left-white.svg',
+	'/half-star-right-white.svg',
+	'/half-star-left-white.svg',
+	'/half-star-right-white.svg',
+	'/half-star-left-white.svg',
+	'/half-star-right-white.svg',
+	'/half-star-left-white.svg',
+	'/half-star-right-white.svg',
+	'/half-star-left-white.svg',
+	'/half-star-right-white.svg'
+];
 
-	const yellowStarSVGs = [
-		'/half-star-left.svg',
-		'/half-star-right.svg',
-		'/half-star-left.svg',
-		'/half-star-right.svg',
-		'/half-star-left.svg',
-		'/half-star-right.svg',
-		'/half-star-left.svg',
-		'/half-star-right.svg',
-		'/half-star-left.svg',
-		'/half-star-right.svg'
-	];
+const yellowStarSVGs = [
+	'/half-star-left.svg',
+	'/half-star-right.svg',
+	'/half-star-left.svg',
+	'/half-star-right.svg',
+	'/half-star-left.svg',
+	'/half-star-right.svg',
+	'/half-star-left.svg',
+	'/half-star-right.svg',
+	'/half-star-left.svg',
+	'/half-star-right.svg'
+];
 ```
 
 ```HTML
 <ul class="stars">
-			{#each Array.from({ length: 10 }) as _, i}
-				{#if i < slider_concept_value + slider_proces_value + slider_creativity_value}
-					<li>
-						<img src={yellowStarSVGs[i]} alt="half star SVG" />
-					</li>
-				{:else}
-					<li>
-						<img src={whiteStarSVGs[i]} alt="white half star SVG" />
-					</li>
-				{/if}
-			{/each}
-		</ul>
+	{#each Array.from({ length: 10 }) as _, i}
+		{#if i < slider_concept_value + slider_proces_value + slider_creativity_value}
+			<li>
+				<img src={yellowStarSVGs[i]} alt="half star SVG" />
+			</li>
+		{:else}
+			<li>
+				<img src={whiteStarSVGs[i]} alt="white half star SVG" />
+			</li>
+		{/if}
+	{/each}
+</ul>
 
 <span class="skills">
-		<h3>Skills:</h3>
+	<h3>Skills:</h3>
 		<ul>
 			<li>
 				{#each rolls as rol (rol.id)}
@@ -603,7 +603,7 @@ const whiteStarSVGs = [
 				{/each}
 			</li>
 		</ul>
-	</span>
+</span>
 ```
 
 ***
@@ -627,32 +627,32 @@ Code vernieuwde usercard component:
 ```HTML
 <a class="usercard" href="/">
 	<span>
-		<div><img src={user.userImage} alt="{user.firstName} {user.lastName} profile image" /></div>
+			<div><img src={user.userImage} alt="{user.firstName} {user.lastName} profile image" /></div>
 		<span>
 			<h3 class="name">{user.firstName} {user.lastName}</h3>
 			<p class="education">{user.education}</p>
 		</span>
 	</span>
 
-	<span class="location-icon">
-		<p class="location">{user.location}</p>
-		<ul class="stars">
-			{#each Array.from({ length: 10 }) as _, i}
-				{#if i < slider_concept_value + slider_proces_value + slider_creativity_value}
-					<li>
-						<img src={yellowStarSVGs[i]} alt="half star SVG" />
-					</li>
-				{:else}
-					<li>
-						<img src={whiteStarSVGs[i]} alt="white half star SVG" />
-					</li>
-				{/if}
-			{/each}
-		</ul>
-	</span>
+<span class="location-icon">
+	<p class="location">{user.location}</p>
+	<ul class="stars">
+		{#each Array.from({ length: 10 }) as _, i}
+			{#if i < slider_concept_value + slider_proces_value + slider_creativity_value}
+				<li>
+					<img src={yellowStarSVGs[i]} alt="half star SVG" />
+				</li>
+			{:else}
+				<li>
+					<img src={whiteStarSVGs[i]} alt="white half star SVG" />
+				</li>
+			{/if}
+		{/each}
+	</ul>
+</span>
 
-	<span class="skills">
-		<h3>Skills:</h3>
+<span class="skills">
+	<h3>Skills:</h3>
 		<ul>
 			<li>
 				{#each rolls as rol (rol.id)}
@@ -662,8 +662,7 @@ Code vernieuwde usercard component:
 				{/each}
 			</li>
 		</ul>
-	</span>
-</a>
+</span>
 ```
 
 ***
@@ -710,12 +709,12 @@ Bron:
 
 ```HTML
 <label for="firstplace" on:click={showPopup} on:keydown={showPopup}>
-		<p>First</p>
-		<span class="image" >
+	<p>First</p>
+	<span class="image" >
 			<img src="/medal1.svg" alt="First place" />
-		</span>
-		<input type="radio" id="firstplace" name="medales" />
-	</label>
+	</span>
+	<input type="radio" id="firstplace" name="medales" />
+</label>
 ```
 
 ```CSS
