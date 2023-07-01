@@ -531,7 +531,48 @@ User card components begonnen
 https://svelte.dev/tutorial/slots
 
 ```ts
+export let user: {
+	firstName: string;
+	lastName: string;
+	location: string;
+	userImage: string;
+	education: string;
+	} = {
+	firstName: 'Sundous',
+	lastName: 'Kanaan',
+	location: 'Japan',
+	userImage: '/fire-emoji.svg',
+	education: 'Communication and Multimedia Design'
+};
+```
 
+```HTML
+<a class="usercard" href="/">
+	<span>
+		<div><img src={user.userImage} alt="{user.firstName} {user.lastName} profile image" /></div>
+		<span>
+			<h3 class="name">{user.firstName} {user.lastName}</h3>
+			<p class="education">{user.education}</p>
+		</span>
+	</span>
+
+	<span class="location-icon">
+		<p class="location">{user.location}</p>
+		<ul class="stars">
+			{#each Array.from({ length: 10 }) as _, i}
+				{#if i < slider_concept_value + slider_proces_value + slider_creativity_value}
+					<li>
+						<img src={yellowStarSVGs[i]} alt="half star SVG" />
+					</li>
+				{:else}
+					<li>
+						<img src={whiteStarSVGs[i]} alt="white half star SVG" />
+					</li>
+				{/if}
+			{/each}
+		</ul>
+	</span>
+</a>
 ```
 
 ***
