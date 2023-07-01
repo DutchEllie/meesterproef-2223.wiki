@@ -369,36 +369,23 @@ Coaching gesprek met Sanne en live code
 ***
 
 ### Dinsdag 20 juni 2023
-Thuisgewerkt
+We hebben besloten om op deze dag thuis te werken. Ik heb onderzoek gedaan naar welke buttons er al bestonden op TIOC en welke wij gebruiken in het Figma bestand. Vervolgens heb ik screenshots gemaakt en in een document gezet als onderzoek. Hierna heb ik de buttons in codepen nagemaakt.
 
-Buttons afgemaakt
 ![Button_research](https://github.com/DutchEllie/meesterproef-2223/assets/40611000/31fb53af-641b-43d6-a1a2-66ec3003d86f)
 
 ```HTML
 <button>ABOUT US</button>
-
 <button class="start-yellow">START</button>
-
 <button class="start-blue">START</button>
-
 <button class="start-grey">START</button>
-
 <button class="details">Details</button>
-
 <button class="view-yellow">View</button>
-
 <button class="view-grey">View</button>
-
 <button class="view-challenge">View challenge</button>
-
 <button class="edit">Edit</button>
-
 <button class="left"><</button>
-
 <button class="right">></button>
-
 <button class="yes">v</button>
-
 <button class="no">x</button>
 ```
 
@@ -508,7 +495,7 @@ button:hover{
   height: 4rem;
 }
 ```
-https://www.angularjswiki.com/fontawesome/csscontentcode/
+Bron: https://www.angularjswiki.com/fontawesome/csscontentcode/
 ***
 
 ### Woensdag 21 juni 2023
@@ -748,7 +735,7 @@ label p {
 ***
 
 ### Woensdag 28 juni 2023
-Op de medals pagina heb ik samen met Sundous de div's veranderd naar labels met radiobuttons. Hierdoor kan de challengehouder één medal of geen medal meegeven aan de deelnemer. Daarnaast heb ik samen met Jeffrey de styling toegepast op de :checked state van de radiobuttons. Vervolgens hebben we een toast-melding toegevoegd wanneer er op de golden medal wordt geklikt, maar dit moet eigenlijk gebeuren wanneer deelnemers dezelfde medals krijgen. Verder heb ik toegevoegd dat standaard, de no medal is gecheckt omdat de meeste deelnemers een no medal zullen krijgen en zo het tijdbesparend is voor de challengehouder om alleen een medal te geven aan de top 3.
+Op de medals pagina heb ik samen met Sundous de div's veranderd naar labels met radiobuttons. Hierdoor kan de challengehouder één medal of geen medal meegeven aan de deelnemer. Daarnaast heb ik samen met Jeffrey de styling toegepast op de :checked state van de radiobuttons. Vervolgens hebben we een toast-melding toegevoegd wanneer er op de golden medal wordt geklikt, maar dit moet eigenlijk gebeuren wanneer deelnemers dezelfde medals krijgen. Verder heb ik toegevoegd dat standaard, de no medal is gecheckt omdat de meeste deelnemers een no medal zullen krijgen en zo het tijdbesparend is voor de challengehouder om alleen een medal te geven aan de top 3. Verder heb ik buttons voor Sundous gemaakt voor de upload pagina.
 
 
 Bron:  
@@ -792,6 +779,28 @@ label:has(input:checked) {
 	flex-direction: column;
 	z-index: 4;
   }
+```
+
+***
+
+```CSS
+.savexit{
+  border: 5px solid var(--blue-button);
+  background-color: var(--white);
+  color: var(--black);
+}
+
+.skipcancel{
+  border: none;
+  color: var(--gray-font);
+  background-color: var(--white);
+  font-weight: lighter;
+}
+
+.skipcancel:hover{
+  background-color: var(--white);
+  color: var(--blue-button);
+}
 ```
 
 ***
