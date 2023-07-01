@@ -527,8 +527,9 @@ Vrijdag hebben we de beoordeling en daarna de expo. Bij de beoordeling zijn we e
 ***
 
 ### Vrijdag 23 juni 2023
-User card components begonnen
-https://svelte.dev/tutorial/slots
+Ik ben begonnen met de User card component.
+
+Bron: https://svelte.dev/tutorial/slots
 
 ```ts
 export let user: {
@@ -717,32 +718,31 @@ Styling van de medals:
 
 ```CSS
 span {
-		width: 100%;
-		height: 100%;
-		
-		display: flex;
-		flex-direction: row;
-		justify-content: space-between;
-		align-items: center;
-	}
+	width: 100%;
+	height: 100%;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	align-items: center;
+}
 
-	label {
-		width: calc(100% / 4.5);
-		height: 100%;
-		background-color: var(--primary-200);
-		box-shadow: var(--shadow-cards);
-		display: flex;
-		flex-direction: column;
-		justify-content: center;
-		align-items: stretch;
-		padding: 1em;
-		gap: .5em;
-	}
+label {
+	width: calc(100% / 4.5);
+	height: 100%;
+	background-color: var(--primary-200);
+	box-shadow: var(--shadow-cards);
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: stretch;
+	padding: 1em;
+	gap: .5em;
+}
 
-	label p {
-		height: fit-content;
-		text-align: center;
-	}
+label p {
+	height: fit-content;
+	text-align: center;
+}
 ```
 
 ***
