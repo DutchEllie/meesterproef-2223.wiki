@@ -529,10 +529,84 @@ Vrijdag hebben we de beoordeling en daarna de expo. Bij de beoordeling zijn we e
 ### Vrijdag 23 juni 2023
 User card components begonnen
 https://svelte.dev/tutorial/slots
+
+```ts
+
+```
+
 ***
 
 ### Maandag 26 juni 2023
-User card components afgemaakt
+Ik heb de usercard component afgemaakt door skills en sterren toe te voegen.
+
+```ts
+interface Rol {
+		id: number;
+		rol: string[];
+	}
+
+let rolls: Rol[] = [
+		{ id: 1, rol: ['film', 'frontender'] },
+		{ id: 2, rol: ['UX/UI', 'frontender', 'designer'] }
+	];
+
+const whiteStarSVGs = [
+		'/half-star-left-white.svg',
+		'/half-star-right-white.svg',
+		'/half-star-left-white.svg',
+		'/half-star-right-white.svg',
+		'/half-star-left-white.svg',
+		'/half-star-right-white.svg',
+		'/half-star-left-white.svg',
+		'/half-star-right-white.svg',
+		'/half-star-left-white.svg',
+		'/half-star-right-white.svg'
+	];
+
+	const yellowStarSVGs = [
+		'/half-star-left.svg',
+		'/half-star-right.svg',
+		'/half-star-left.svg',
+		'/half-star-right.svg',
+		'/half-star-left.svg',
+		'/half-star-right.svg',
+		'/half-star-left.svg',
+		'/half-star-right.svg',
+		'/half-star-left.svg',
+		'/half-star-right.svg'
+	];
+```
+
+```HTML
+<ul class="stars">
+			{#each Array.from({ length: 10 }) as _, i}
+				{#if i < slider_concept_value + slider_proces_value + slider_creativity_value}
+					<li>
+						<img src={yellowStarSVGs[i]} alt="half star SVG" />
+					</li>
+				{:else}
+					<li>
+						<img src={whiteStarSVGs[i]} alt="white half star SVG" />
+					</li>
+				{/if}
+			{/each}
+		</ul>
+
+<span class="skills">
+		<h3>Skills:</h3>
+		<ul>
+			<li>
+				{#each rolls as rol (rol.id)}
+					{#each rol.rol as userrol}
+						<p>{userrol}</p>
+					{/each}
+				{/each}
+			</li>
+		</ul>
+	</span>
+```
+
+***
 
 Scroll to top button and function
 function scroll() {
@@ -546,12 +620,135 @@ function scroll() {
 ***
 
 ### Dinsdag 27 juni 2023
-User card components veranderd
-Medals pagina gemaakt met Sundous
+Ik heb de usercard component aangepast, waarbij ik inspiratie van Sundous haar component teamUsers heb gekregen, want haar component heeft een vergelijkbare styling, maar met enkel verschil. Dit heb ik gedaan om het visueel consistent te houden. Daarnaast heb ik samen met Sundous gewerkt aan de medals pagina. We hebben een component gemaakt met de medals als image in een div gezet en die naast elkaar gezet. Met deze component kunnen challengehouders een medal geven aan een deelnemer.
+
+Code vernieuwde usercard component:
+
+```HTML
+<a class="usercard" href="/">
+	<span>
+		<div><img src={user.userImage} alt="{user.firstName} {user.lastName} profile image" /></div>
+		<span>
+			<h3 class="name">{user.firstName} {user.lastName}</h3>
+			<p class="education">{user.education}</p>
+		</span>
+	</span>
+
+	<span class="location-icon">
+		<p class="location">{user.location}</p>
+		<ul class="stars">
+			{#each Array.from({ length: 10 }) as _, i}
+				{#if i < slider_concept_value + slider_proces_value + slider_creativity_value}
+					<li>
+						<img src={yellowStarSVGs[i]} alt="half star SVG" />
+					</li>
+				{:else}
+					<li>
+						<img src={whiteStarSVGs[i]} alt="white half star SVG" />
+					</li>
+				{/if}
+			{/each}
+		</ul>
+	</span>
+
+	<span class="skills">
+		<h3>Skills:</h3>
+		<ul>
+			<li>
+				{#each rolls as rol (rol.id)}
+					{#each rol.rol as userrol}
+						<p>{userrol}</p>
+					{/each}
+				{/each}
+			</li>
+		</ul>
+	</span>
+</a>
+```
+
+***
+
+Styling van de medals:
+
+```CSS
+span {
+		width: 100%;
+		height: 100%;
+		
+		display: flex;
+		flex-direction: row;
+		justify-content: space-between;
+		align-items: center;
+	}
+
+	label {
+		width: calc(100% / 4.5);
+		height: 100%;
+		background-color: var(--primary-200);
+		box-shadow: var(--shadow-cards);
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items: stretch;
+		padding: 1em;
+		gap: .5em;
+	}
+
+	label p {
+		height: fit-content;
+		text-align: center;
+	}
+```
+
 ***
 
 ### Woensdag 28 juni 2023
-Medals pagina
+Op de medals pagina heb ik samen met Sundous de div's veranderd naar labels met radiobuttons. Hierdoor kan de challengehouder één medal of geen medal meegeven aan de deelnemer. Daarnaast heb ik samen met Jeffrey de styling toegepast op de :checked state van de radiobuttons. Vervolgens hebben we een toast-melding toegevoegd wanneer er op de golden medal wordt geklikt, maar dit moet eigenlijk gebeuren wanneer deelnemers dezelfde medals krijgen. Verder heb ik toegevoegd dat standaard, de no medal is gecheckt omdat de meeste deelnemers een no medal zullen krijgen en zo het tijdbesparend is voor de challengehouder om alleen een medal te geven aan de top 3.
+
+
+Bron:  
+
+```HTML
+<label for="firstplace" on:click={showPopup} on:keydown={showPopup}>
+		<p>First</p>
+		<span class="image" >
+			<img src="/medal1.svg" alt="First place" />
+		</span>
+		<input type="radio" id="firstplace" name="medales" />
+	</label>
+```
+
+```CSS
+input[type='radio'] {
+	position: absolute;
+	transform: scale(0);
+}
+
+label:focus-within {
+	border: 5px solid var(--accent-success-500);
+	background-color: var(--accent-success-100);
+}
+
+label:has(input:checked) {
+	border: 5px solid var(--accent-success-500);
+	background-color: var(--accent-success-100);
+}
+
+.popup {
+	position: fixed;
+	top: 8.5%;
+	right: 1.75%;
+	height: fit-content;
+	width: fit-content;
+	border-radius: 5px;
+	background: var(--accent-danger-100);
+	box-shadow: var(--shadow-cards);
+	display: flex;
+	flex-direction: column;
+	z-index: 4;
+  }
+```
+
 ***
 
 ### Donderdag 29 juni 2023
