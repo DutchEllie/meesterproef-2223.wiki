@@ -138,9 +138,7 @@ We hebben gekozen om met SvelteKit te werken, omdat het een nieuw en populair fr
 ***
 
 ### Vrijdag 02 juni 2023
-Debriefing afgerond
-Opdrachtgever bezoekt ons op het TTH.
-Begin gemaakt met persona's
+We hebben de debriefing afgerond, daarin hebben we alle belangrijke aspecten van het project samengevat. Daarnaast hebben we bezoek gehad van de opdrachtgever op het TTH. Ik ben begonnen met het maken van een persona. Hierdoor hoop ik een beter begrip te krijgen van de doelgroep van ons project.
 
 ```
 Beste Bart-Jan Steerenberg,
@@ -549,7 +547,7 @@ function scroll() {
 
 ### Dinsdag 27 juni 2023
 User card components veranderd
-Medals pagina
+Medals pagina gemaakt met Sundous
 ***
 
 ### Woensdag 28 juni 2023
@@ -557,11 +555,21 @@ Medals pagina
 ***
 
 ### Donderdag 29 juni 2023
-uploadedWork.svelte (component van deelnemers team) toegevoegd aan onze pagina
+Ik heb het uploadedWork.svelte component, dat door het deelnemers team is gemaakt, toegevoegd aan onze pagina. Dit component zorgt ervoor dat challengehouders het werk van de deelnemers kunnen zien en beoordelen tijdens het geven van feedback. Daarnaast heb ik de bug van de buttons gefixt dat door een merge kapot ging.
+
+De code voor het importeren van het component:
+```ts
+import UploadedWork from '$lib/uploadedWork.svelte';
+```
+
+```HTML
+<div class="werkreview">
+	<UploadedWork/>
+</div>
+```
+
 ***
 
 
 ### Vrijdag 30 juni 2023
-Eindpresentatie voor de opdrachtgever. 10:00 Theo Thijssenhuis. en EXPO.
-
-***
+We hebben een eindpresentatie aan de opdrachtgever gegeven. De eindpresentatie is om 10:00 in het Theo Thijssenhuis. Hier zullen we het project en resultaat aan de opdrachtgever presenteren. Vervolgens hebben we de beoordeling van onze coash en hebben we een EXPO voor andere leden van de minor, docenten en andere mensen die geïnteresseerd zijn in ons project.
