@@ -551,6 +551,27 @@ Vervolgens kan je het op deze manier gebruiken:
 <Buttons variant="left"/>
 ```
 
+Het variant kan je vervangen door één van deze om zo een andere styling te krijgen:
+
+```ts
+<script lang="ts">
+    export let variant: 
+    "primary" |
+    "start-yellow" |	
+    "start-blue" |
+    "start-grey" |
+    "details" |
+    "view-yellow" |
+    "view-grey" |
+    "view-challenge" |
+    "edit" |
+    "left" |
+    "right" |
+    "up" |
+    "yes" |
+    "no";
+```
+
 Bron: https://fontawesome.com/v5/docs/web/advanced/css-pseudo-elements
 
 Code review notities:
