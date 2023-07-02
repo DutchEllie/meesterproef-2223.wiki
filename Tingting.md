@@ -772,7 +772,7 @@ label p {
 Op de medals pagina heb ik samen met Sundous de div's veranderd naar labels met radiobuttons. Hierdoor kan de challengehouder één medal of geen medal meegeven aan de deelnemer. Daarnaast heb ik samen met Jeffrey de styling toegepast op de :checked state van de radiobuttons. Vervolgens hebben we een toast-melding toegevoegd wanneer er op de golden medal wordt geklikt, maar dit moet eigenlijk gebeuren wanneer deelnemers dezelfde medals krijgen. Verder heb ik toegevoegd dat standaard, de no medal is gecheckt omdat de meeste deelnemers een no medal zullen krijgen en zo het tijdbesparend is voor de challengehouder om alleen een medal te geven aan de top 3. Verder heb ik buttons voor Sundous gemaakt voor de upload pagina.
 
 
-Bron:  
+Bron: https://stackoverflow.com/questions/4641752/css-how-to-style-a-selected-radio-buttons-label
 
 ```HTML
 <label for="firstplace" on:click={showPopup} on:keydown={showPopup}>
