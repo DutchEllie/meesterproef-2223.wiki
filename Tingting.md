@@ -350,6 +350,7 @@ We hebben veel gebrainstormd hoe en wat we op de dashboardpagina en feedbackpagi
 <img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/17fb94c3-1b38-4356-ba0c-c76753e86fa3" width="300" />
 
 Tabel mobile inspiratie:
+
 <img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/c95dca42-92df-491b-86b1-f24381c63858" width="300" />
 
 Bron: https://www.google.com/search?q=table+mobile+version&sxsrf=APwXEdd_HCj0nqE9dHi-Gt0cPiOE43ulIw:1687175832233&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiyoZ3ho8__AhVHjqQKHRvzBugQ0pQJegQIBRAC&biw=1463&bih=691&dpr=1.75#imgrc=SufnVvbLnH3GBM
