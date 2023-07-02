@@ -510,18 +510,14 @@ Bron: https://www.angularjswiki.com/fontawesome/csscontentcode/
 ***
 
 ### Woensdag 21 juni 2023
-Code review
-
-Joost zei dat we dit kunnen gebruiken voor commits (om het leuk te houden)
-https://gitmoji.dev/
-
-Joost raadt aan om alles in het engels te doen/schrijven (dus bv ook design rationale)
+Code review notities:
+* Joost zei dat we dit kunnen gebruiken voor commits (om het leuk te houden) https://gitmoji.dev/
+* Joost raadt aan om alles in het engels te doen/schrijven (dus bv ook design rationale)
 ***
 
 ### Donderdag 22 juni 2023
-Design review
-
-Vrijdag hebben we de beoordeling en daarna de expo. Bij de beoordeling zijn we er niet bij. Het project moet van zichzelf spreken.
+Design review notities:
+* Vrijdag hebben we de beoordeling en daarna de expo. Bij de beoordeling zijn we er niet bij. Het project moet van zichzelf spreken.
 ***
 
 ### Vrijdag 23 juni 2023
@@ -577,7 +573,7 @@ export let user: {
 ***
 
 ### Maandag 26 juni 2023
-Ik heb de usercard component afgemaakt door skills en sterren toe te voegen. Daarnaast heb ik een scroll to top button gemaakt.
+Ik heb de usercard component afgemaakt door skills en sterren toe te voegen. De challengehouders kunnen een aantal sterren meegeven aan het werk van een deelnemer. Daarnaast heb ik een scroll to top button gemaakt. 
 
 ```ts
 interface Rol {
@@ -648,7 +644,7 @@ const yellowStarSVGs = [
 
 ***
 
-Scroll to top button and function
+Scroll to top button and function:
 
 ```js
 function scroll() {
