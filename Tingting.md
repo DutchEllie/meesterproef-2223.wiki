@@ -377,12 +377,9 @@ Feedback notities:
 ***
 
 ### Maandag 19 juni 2023
-Ik ben begonnen met het verwerken van de feedback om ons project te verbeteren. De share knop heb ik verwijderd. 
-Beginnen met button components
+Ik ben begonnen met het verwerken van de feedback om ons project te verbeteren. Vervolgens ben ik met button components begonnen. Verder hadden we een coaching gesprek met Sanne en live code sessie van hem gehad. Hij had een donut chart voor ons gemaakt die we konden implementeren in ons dashboard pagina. 
 
-Coaching gesprek met Sanne en live code
-
-<img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/8db8b39f-0d60-40a0-b02e-659b2a109b5d" width="500" />
+<img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/8db8b39f-0d60-40a0-b02e-659b2a109b5d" width="300" />
 
 ```CSS
 body{
