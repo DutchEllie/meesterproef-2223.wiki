@@ -10,6 +10,7 @@
 * [Quenten](https://github.com/DutchEllie/meesterproef-2223/wiki/Quenten)
 * [Melvin](https://github.com/DutchEllie/meesterproef-2223/wiki/Melvin)
 * [Tingting](https://github.com/DutchEllie/meesterproef-2223/wiki/Tingting)
+* [Tingting's reflectie](https://github.com/DutchEllie/meesterproef-2223/wiki/Tingting-Reflectie)
 * [Sundous](https://github.com/DutchEllie/meesterproef-2223/wiki/Sundous)
 * [Jeffrey](https://github.com/DutchEllie/meesterproef-2223/wiki/Jeffrey)
 * [Safouane](https://github.com/DutchEllie/meesterproef-2223/wiki/Safouane)
