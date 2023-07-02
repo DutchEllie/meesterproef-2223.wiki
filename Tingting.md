@@ -537,6 +537,22 @@ Bron: https://www.angularjswiki.com/fontawesome/csscontentcode/
 ***
 
 ### Woensdag 21 juni 2023
+Ik heb de buttons in een component gezet en zo nodig een before toegevoegd voor een icon naast de tekst.
+
+Je kan het button component inladen door dit te importeren:
+
+```ts
+import Buttons from '$lib/Buttons.svelte';
+```
+
+Vervolgens kan je het op deze manier gebruiken:
+
+```HTML
+<Buttons variant="left"/>
+```
+
+Bron: https://fontawesome.com/v5/docs/web/advanced/css-pseudo-elements
+
 Code review notities:
 * Joost zei dat we dit kunnen gebruiken voor commits (om het leuk te houden) https://gitmoji.dev/
 * Joost raadt aan om alles in het engels te doen/schrijven (dus bv ook design rationale)
