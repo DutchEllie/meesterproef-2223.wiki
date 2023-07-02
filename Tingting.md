@@ -1,5 +1,7 @@
 # Productbiografie
 
+![image](https://github.com/DutchEllie/meesterproef-2223/assets/40611000/520dc1d4-2dc3-4a9e-b5da-2f3f49256670)
+
 ## Week 1 Dinsdag 30 mei 2023 - 2 juni 2023 
 
 ### Dinsdag 30 mei 2023
@@ -358,6 +360,9 @@ Vragenlijst opgesteld voor de opdrachtgever:
 ### Vrijdag 16 juni 2023
 14:00 Treehouse. We hebben een bezoek gebracht aan de opdrachtgever en feedback ontvangen. De opdrachtgever was dit keer zeer tevreden over de designs. Hij vond dat we goed op weg waren. Daarnaast hebben we ook feedback ontvangen om ons project te verbeteren.
 
+![image](https://github.com/DutchEllie/meesterproef-2223/assets/40611000/12aba5a2-1af6-4498-98e1-1716ba332359)
+<img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/c2c1c720-9e44-42a4-be6d-3db190250245" width="500" />
+
 Feedback notities:
 * Challengehouders hebben meestal maar 1 challenge per jaar. Houd daar rekening mee
 * Niet in percentages werken. Gebruik hele waarden
@@ -371,7 +376,7 @@ Feedback notities:
 ***
 
 ### Maandag 19 juni 2023
-Feedback verwerken
+Ik ben begonnen met het verwerken van de feedback om ons project te verbeteren. De share knop heb ik verwijderd. 
 Beginnen met button components
 
 Coaching gesprek met Sanne en live code
@@ -828,6 +833,7 @@ import UploadedWork from '$lib/uploadedWork.svelte';
 
 ***
 
-
 ### Vrijdag 30 juni 2023
 We hebben een eindpresentatie aan de opdrachtgever gegeven. De eindpresentatie is om 10:00 in het Theo Thijssenhuis. Hier zullen we het project en resultaat aan de opdrachtgever presenteren. Vervolgens hebben we de beoordeling van onze coash en hebben we een EXPO voor andere leden van de minor, docenten en andere mensen die geïnteresseerd zijn in ons project.
+
+![image](https://github.com/DutchEllie/meesterproef-2223/assets/40611000/c951550e-14d0-49ec-95f5-1bdddfbbb488)
