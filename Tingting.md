@@ -356,7 +356,18 @@ Vragenlijst opgesteld voor de opdrachtgever:
 ***
 
 ### Vrijdag 16 juni 2023
-14:00 Treehouse. We hebben een bezoek gebracht aan de opdrachtgever en feedback ontvangen. De opdrachtgever was dit keer zeer tevreden over de designs. 
+14:00 Treehouse. We hebben een bezoek gebracht aan de opdrachtgever en feedback ontvangen. De opdrachtgever was dit keer zeer tevreden over de designs. Hij vond dat we goed op weg waren. Daarnaast hebben we ook feedback ontvangen om ons project te verbeteren.
+
+Feedback notities:
+* Challengehouders hebben meestal maar 1 challenge per jaar. Houd daar rekening mee
+* Niet in percentages werken. Gebruik hele waarden
+* Filteren op deelnemers, bijvoorbeeld filteren op land
+* De share knop is niet nodig voor challengehouders
+* De ja-stap heeft meer waarde dan wij eerder dachten
+* Nominees zijn niet nodig
+* Een goede challenge zou 20 deelnemers hebben.
+* Algemene voorwaarden, uit hoeveel deelnemers mag een team bestaan?
+
 ***
 
 ### Maandag 19 juni 2023
