@@ -342,11 +342,12 @@ Feedback notities:
 
 ***
 
-### Dinsdag 13 juni 2023
+### Dinsdag 13 juni 2023 & Woensdag 14 juni 2023
 
-***
+We hebben veel gebrainstormd hoe en wat we op de dashboardpagina en feedbackpagina gaan laten zien.Ik heb schetsen gemaakt voor het Hi-Fi ontwerp voor het dashboard. Hierna volgen enkele voorbeelden ervan. Daarnaast heb ik nagedacht op wat challengehouders kunnen beoordelen. Voor nu had ik bedacht om op concept, presentatie en creativiteit te beoordelen.
 
-### Woensdag 14 juni 2023
+<img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/a8e531b0-5849-466d-93fe-26f514f97d4a" width="300" />
+<img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/17fb94c3-1b38-4356-ba0c-c76753e86fa3" width="300" />
 
 ***
 
