@@ -338,6 +338,8 @@ Feedback notities:
 * Cancel challenge button
 * Extensive feedback: slider in plaats van knoppen (meer kleuren, cooler maken en geef super een echte waarde)
 
+![image](https://github.com/DutchEllie/meesterproef-2223/assets/40611000/c951550e-14d0-49ec-95f5-1bdddfbbb488)
+
 ***
 
 ### Dinsdag 13 juni 2023
@@ -361,7 +363,6 @@ Vragenlijst opgesteld voor de opdrachtgever:
 14:00 Treehouse. We hebben een bezoek gebracht aan de opdrachtgever en feedback ontvangen. De opdrachtgever was dit keer zeer tevreden over de designs. Hij vond dat we goed op weg waren. Daarnaast hebben we ook feedback ontvangen om ons project te verbeteren.
 
 ![image](https://github.com/DutchEllie/meesterproef-2223/assets/40611000/12aba5a2-1af6-4498-98e1-1716ba332359)
-<img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/c2c1c720-9e44-42a4-be6d-3db190250245" width="500" />
 
 Feedback notities:
 * Challengehouders hebben meestal maar 1 challenge per jaar. Houd daar rekening mee
@@ -836,4 +837,4 @@ import UploadedWork from '$lib/uploadedWork.svelte';
 ### Vrijdag 30 juni 2023
 We hebben een eindpresentatie aan de opdrachtgever gegeven. De eindpresentatie is om 10:00 in het Theo Thijssenhuis. Hier zullen we het project en resultaat aan de opdrachtgever presenteren. Vervolgens hebben we de beoordeling van onze coash en hebben we een EXPO voor andere leden van de minor, docenten en andere mensen die geïnteresseerd zijn in ons project.
 
-![image](https://github.com/DutchEllie/meesterproef-2223/assets/40611000/c951550e-14d0-49ec-95f5-1bdddfbbb488)
+![image](https://github.com/DutchEllie/meesterproef-2223/assets/40611000/861c8f0c-541d-47e7-ba04-d6c91f29dddf)
