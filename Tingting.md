@@ -382,7 +382,30 @@ Beginnen met button components
 
 Coaching gesprek met Sanne en live code
 
-<img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/c2c1c720-9e44-42a4-be6d-3db190250245" width="500" />
+<img src="https://github.com/DutchEllie/meesterproef-2223/assets/40611000/8db8b39f-0d60-40a0-b02e-659b2a109b5d" width="500" />
+
+```CSS
+body{
+  height: 100dvh;
+  background-image: linear-gradient(pink, purple);
+}
+
+div{
+  --p: 20%;
+  
+  width: 20em;
+  aspect-ratio: 1;
+  background-color: green;
+  border-radius: 50%;
+  
+  background-image: radial-gradient(red 52%, transparent 60%);
+  background-image: conic-gradient(red var(--p), transparent 0);
+  
+  -webkit-mask: radial-gradient(#fff0 50%, red calc(50% + 1px));
+    mask: radial-gradient(#fff0 50%, red calc(50% + 1px))
+}
+```
+
 ***
 
 ### Dinsdag 20 juni 2023
