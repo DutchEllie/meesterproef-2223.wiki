@@ -2,6 +2,13 @@
 
 ![image](https://github.com/DutchEllie/meesterproef-2223/assets/40611000/520dc1d4-2dc3-4a9e-b5da-2f3f49256670)
 
+### Leerdoelen
+* Svelte-framework leren
+* Microinteracties
+* Werken met Strapi
+
+***
+
 ## Week 1 Dinsdag 30 mei 2023 - 2 juni 2023 
 
 ### Dinsdag 30 mei 2023
