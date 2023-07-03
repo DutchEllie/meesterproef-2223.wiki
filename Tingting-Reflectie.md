@@ -1,5 +1,17 @@
 ## Reflectie
 
+Naam en studentnummer: Tingting Li | 500859746
+
+School: Hogeschool van Amsterdam
+
+Opleiding: Communicatie en Multimedia Design
+
+Minor: Web Design & Development
+
+Coach: Sanne 't Hooft
+
+***
+
 ### Situatie
 De meesterproef duurde van dinsdag 30 mei tot en met vrijdag 30 juni. We (mijn team Quenten, Melvin, Sundous en mezelf) moesten een ‘crowd storming functionaliteit’ voor het platform tioc.nl ontwerpen en ontwikkelen. Dit project werd geleid door de product owners: Bart-Jan Steerenberg, Nauko Leong en Anneloes van Gaalen. Het doel was om een functionaliteit te creëren waarbij deelnemers konden deelnemen aan design challenges, terwijl docenten en bedrijven/organisaties challenges konden uitzetten voor (project)onderwijs, studenten en professionals. 
 
