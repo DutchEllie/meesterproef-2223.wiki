@@ -1,6 +1,23 @@
-- [Product biografie Safouane Messaoudi](#product-biografie-safouane-messaoudi)
-- [Link naar het bestand [Google Docs](https://docs.google.com/document/d/1-lRaFHpa9mnWUZBwTHyJ6nIFsWCvoelNJWsyfrQ7IdU/edit)](#link-naar-het-bestand--google-docs--https---docsgooglecom-document-d-1-lrafhpa9mnwuzbwthyj6nifswcvoelnjwsyfrq7idu-edit-)
-  * [Product Biografie](#product-biografie)
+Product Biografie
+
+![](https://lh4.googleusercontent.com/NnjGwJ0Nw4d7AG1w8XOLWRBtO_eQPE7onxT3TxlLu3ZudyEo5YvEvyYjU9QdfqSR3tcAuotxd1GwLTblRvKzMJuA3VvLqaKFKH02xQqSymUjHoj17rMO5kfjn7Hqzs4DT_7rLz_U4CuhG6ZW8Wqqi3w)
+
+Naam: Safouane Messaoudi
+
+School: Windesheim Almere
+
+Opleiding: HBO-ICT
+
+Minor: Web design & development aan de Hogeschool van Amsterdam
+
+Studentnummer: s1158048
+
+Coach: Sanne 't Hoofd
+
+
+***
+
+
 - [Leerdoelen voor deze meesterproef (na gesprek met coach)](#leerdoelen-voor-deze-meesterproef--na-gesprek-met-coach-)
 - [Week 1](#week-1)
     + [Het begin](#het-begin)
