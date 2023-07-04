@@ -1,3 +1,5 @@
+De PDF is beter gemaakt. Deze staat op DLO en is anders te zien via [google drive](https://drive.google.com/file/d/18NniCQVEc4C2paIAaLWwP92zwnUT9XbU/view?usp=sharing)
+
 # Product biografie
 
 ![image](https://github.com/DutchEllie/meesterproef-2223/assets/74112414/4ba79568-701a-4568-8dd3-3859b660fbd3)
