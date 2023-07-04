@@ -1,57 +1,30 @@
-# Product biografie Safouane Messaoudi
+- [Product biografie Safouane Messaoudi](#product-biografie-safouane-messaoudi)
+- [Link naar het bestand [Google Docs](https://docs.google.com/document/d/1-lRaFHpa9mnWUZBwTHyJ6nIFsWCvoelNJWsyfrQ7IdU/edit)](#link-naar-het-bestand--google-docs--https---docsgooglecom-document-d-1-lrafhpa9mnwuzbwthyj6nifswcvoelnjwsyfrq7idu-edit-)
+  * [Product Biografie](#product-biografie)
+- [Leerdoelen voor deze meesterproef (na gesprek met coach)](#leerdoelen-voor-deze-meesterproef--na-gesprek-met-coach-)
+- [Week 1](#week-1)
+    + [Het begin](#het-begin)
+      - [Sveltekit heel even in het kort](#sveltekit-heel-even-in-het-kort)
+- [Week 2](#week-2)
+    + [Stappen achteruit](#stappen-achteruit)
+    + [Vrijdag 09 juni 2023](#vrijdag-09-juni-2023)
+- [Agenda](#agenda)
+  * [Aanwezigen](#aanwezigen)
+  * [Vergaderpunten](#vergaderpunten)
+  * [W.V.T.T.K.](#wvttk)
+  * [Rondvraag](#rondvraag)
+  * [Afsluiting](#afsluiting)
+- [Week 3](#week-3)
+    + [Stappen vooruit](#stappen-vooruit)
+- [Week 4](#week-4)
+    + [Coderen op volle toeren](#coderen-op-volle-toeren)
+- [Week 5](#week-5)
+    + [Het einde in zicht](#het-einde-in-zicht)
+- [Conclusies](#conclusies)
+    + [Het einde](#het-einde)
+      - [Conclusie meesterproef](#conclusie-meesterproef)
+      - [Conclusie minor](#conclusie-minor)
 
-# Link naar het bestand [Google Docs](https://docs.google.com/document/d/1-lRaFHpa9mnWUZBwTHyJ6nIFsWCvoelNJWsyfrQ7IdU/edit)
-
-
-Product Biografie
-
-![](https://lh4.googleusercontent.com/NnjGwJ0Nw4d7AG1w8XOLWRBtO_eQPE7onxT3TxlLu3ZudyEo5YvEvyYjU9QdfqSR3tcAuotxd1GwLTblRvKzMJuA3VvLqaKFKH02xQqSymUjHoj17rMO5kfjn7Hqzs4DT_7rLz_U4CuhG6ZW8Wqqi3w)
-
-Naam: Safouane Messaoudi
-
-School: Windesheim Almere
-
-Opleiding: HBO-ICT
-
-Minor: Web design & development aan de Hogeschool van Amsterdam
-
-Studentnummer: s1158048
-
-Coach: Sanne 't Hoofd
-
-[Leerdoelen voor deze meesterproef (na gesprek met coach)  2](https://docs.google.com/document/d/1-lRaFHpa9mnWUZBwTHyJ6nIFsWCvoelNJWsyfrQ7IdU/edit#heading=h.2jtx4puis5q)
-
-[Week 1  2](https://docs.google.com/document/d/1-lRaFHpa9mnWUZBwTHyJ6nIFsWCvoelNJWsyfrQ7IdU/edit#heading=h.jr1088tknk6m)
-
-[Het begin  2](https://docs.google.com/document/d/1-lRaFHpa9mnWUZBwTHyJ6nIFsWCvoelNJWsyfrQ7IdU/edit#heading=h.rvti34gqtndp)
-
-[Sveltekit heel even in het kort  3](https://docs.google.com/document/d/1-lRaFHpa9mnWUZBwTHyJ6nIFsWCvoelNJWsyfrQ7IdU/edit#heading=h.zidzh9lc6son)
-
-[Week 2  4](https://docs.google.com/document/d/1-lRaFHpa9mnWUZBwTHyJ6nIFsWCvoelNJWsyfrQ7IdU/edit#heading=h.x7vujveweb6r)
-
-[Stappen achteruit  4](https://docs.google.com/document/d/1-lRaFHpa9mnWUZBwTHyJ6nIFsWCvoelNJWsyfrQ7IdU/edit#heading=h.ha9thpm81gwb)
-
-[Vrijdag 09 juni 2023  4](https://docs.google.com/document/d/1-lRaFHpa9mnWUZBwTHyJ6nIFsWCvoelNJWsyfrQ7IdU/edit#heading=h.fk14fp4ixy75)
-
-[Week 3  6](https://docs.google.com/document/d/1-lRaFHpa9mnWUZBwTHyJ6nIFsWCvoelNJWsyfrQ7IdU/edit#heading=h.bqmsel8vcm84)
-
-[Stappen vooruit  6](https://docs.google.com/document/d/1-lRaFHpa9mnWUZBwTHyJ6nIFsWCvoelNJWsyfrQ7IdU/edit#heading=h.3nc1rty9ax18)
-
-[Week 4  13](https://docs.google.com/document/d/1-lRaFHpa9mnWUZBwTHyJ6nIFsWCvoelNJWsyfrQ7IdU/edit#heading=h.45paamn3u9l9)
-
-[Coderen op volle toeren  13](https://docs.google.com/document/d/1-lRaFHpa9mnWUZBwTHyJ6nIFsWCvoelNJWsyfrQ7IdU/edit#heading=h.1wvsl82nuwy)
-
-[Week 5  18](https://docs.google.com/document/d/1-lRaFHpa9mnWUZBwTHyJ6nIFsWCvoelNJWsyfrQ7IdU/edit#heading=h.rhqxsqc8ddl2)
-
-[Het einde in zicht  18](https://docs.google.com/document/d/1-lRaFHpa9mnWUZBwTHyJ6nIFsWCvoelNJWsyfrQ7IdU/edit#heading=h.c6tfy1pefcs6)
-
-[Conclusies  21](https://docs.google.com/document/d/1-lRaFHpa9mnWUZBwTHyJ6nIFsWCvoelNJWsyfrQ7IdU/edit#heading=h.x6vptwyak6wi)
-
-[Het einde  21](https://docs.google.com/document/d/1-lRaFHpa9mnWUZBwTHyJ6nIFsWCvoelNJWsyfrQ7IdU/edit#heading=h.fshuycczrxke)
-
-[Conclusie meesterproef  21](https://docs.google.com/document/d/1-lRaFHpa9mnWUZBwTHyJ6nIFsWCvoelNJWsyfrQ7IdU/edit#heading=h.vr6v4bqte0ss)
-
-[Conclusie minor  21](https://docs.google.com/document/d/1-lRaFHpa9mnWUZBwTHyJ6nIFsWCvoelNJWsyfrQ7IdU/edit#heading=h.b4u4c9oxwgns)
 
 Leerdoelen voor deze meesterproef (na gesprek met coach)
 ========================================================
